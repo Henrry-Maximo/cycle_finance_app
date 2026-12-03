@@ -12,8 +12,14 @@ import { MonthExpensesAmountCard } from './month-expenses-amount-card';
 import { MonthSpentCard } from './month-spent-card';
 import { PopularSpentsChart } from './popular-spents-chart';
 import { SpentChart } from './spent-chart';
+import { useEffect, useState } from 'react';
+
+import * as datefns from 'date-fns';
+import { ptBR } from 'date-fns/locale';
 
 export function Dashboard() {
+  const [date, setDate] = useState(new Date());
+
   const greeting = () => {
     const hour = new Date().getHours();
     if (hour < 5) return 'Boa madrugada';
@@ -21,6 +27,14 @@ export function Dashboard() {
     if (hour < 18) return 'Boa tarde';
     return 'Boa noite';
   };
+
+  useEffect(() => {
+    let timer = setInterval(() => setDate(new Date()), 1000); // 1s em 1s
+
+    return function cleanup() {
+      clearInterval(timer);
+    };
+  }, []);
 
   const { data: metrics, isLoading } = useQuery({
     queryKey: ['metrics', 'user-expenses'],
@@ -48,7 +62,7 @@ export function Dashboard() {
           ) : (
             <>
               <h1 className="text-3xl font-bold tracking-tight">
-                {greeting()},
+                {greeting()},{' '}
                 <span className="text-primary">
                   {profile?.name
                     .split('-')
@@ -56,9 +70,16 @@ export function Dashboard() {
                     .join(' ')}
                 </span>
               </h1>
-              <p className="text-muted-foreground text-sm">
-                Dashboard: resumo das suas finanças.
-              </p>
+              <div className="flex justify-between">
+                <p className="text-muted-foreground text-sm">
+                  Dashboard: resumo das suas finanças.
+                </p>
+                <span className="text-xs">
+                  {datefns.format(date, 'dd/MM/yyyy HH:MM:ss', {
+                    locale: ptBR,
+                  })}
+                </span>
+              </div>
             </>
           )}
         </div>
