@@ -135,7 +135,7 @@
 - [x] Upload de comprovante (imagem - arquivo) via form;
 - [x] Permitir cadastrar data manualmente na despesa;
 - [x] Adiciona link para página de apresentação do serviço;
-- [x] Mensagem genérica no cadastro de conta, pra não informar que existe;
+- [x] Mensagem genérica no cadastro de conta, pra não informar que existe;  
 - [x] Contruír ladingpage de apresentação do produto;
 - [x] Adicionar recaptcha na tela de cadastro de usuários para evitar bot;
 - [ ] Adicionar relógio visual no dashboard;
@@ -146,6 +146,7 @@
 - [ ] Personalizar alerta do checkbox (browser);
 - [ ] Adicionar verificador de autenticação para redicionar para home;
 - [ ] Verificar atualizações de informações de acordo com ações.
+- [ ] Inverter data do gráfico para padrão DD/MM/YEAR
 
 ### Cobertura dos Testes Unitários
 
