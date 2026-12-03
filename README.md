@@ -138,15 +138,15 @@
 - [x] Mensagem genérica no cadastro de conta, pra não informar que existe;  
 - [x] Contruír ladingpage de apresentação do produto;
 - [x] Adicionar recaptcha na tela de cadastro de usuários para evitar bot;
-- [ ] Adicionar relógio visual no dashboard;
+- [x] Adicionar relógio visual no dashboard;
 - [ ] Ajustar responsividade dos componentes;
 - [ ] Corrigir filtros na pesquisa de despesas;
 - [ ] Adicionar versão da plataforma na interface e API;
 - [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Personalizar alerta do checkbox (browser);
 - [ ] Adicionar verificador de autenticação para redicionar para home;
-- [ ] Verificar atualizações de informações de acordo com ações.
-- [ ] Inverter data do gráfico para padrão DD/MM/YEAR
+- [ ] Verificar atualizações de informações de acordo com ações;
+- [ ] Inverter data do gráfico para padrão DD/MM/YEAR.
 
 ### Cobertura dos Testes Unitários
 

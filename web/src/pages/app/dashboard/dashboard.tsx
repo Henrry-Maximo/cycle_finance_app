@@ -74,7 +74,7 @@ export function Dashboard() {
                 <p className="text-muted-foreground text-sm">
                   Dashboard: resumo das suas finanças.
                 </p>
-                <span className="text-xs">
+                <span className="text-muted-foreground text-xs">
                   {datefns.format(date, 'dd/MM/yyyy HH:MM:ss', {
                     locale: ptBR,
                   })}
