@@ -140,7 +140,7 @@
 - [x] Adicionar recaptcha na tela de cadastro de usuários para evitar bot;
 - [x] Adicionar relógio visual no dashboard;
 - [ ] Ajustar responsividade dos componentes;
-- [ ] Corrigir filtros na pesquisa de despesas;
+- [x] Corrigir filtros na pesquisa de despesas;
 - [ ] Adicionar versão da plataforma na interface e API;
 - [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Personalizar alerta do checkbox (browser);
