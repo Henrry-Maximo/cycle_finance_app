@@ -22,6 +22,7 @@ export function Dashboard() {
 
   const greeting = () => {
     const hour = new Date().getHours();
+
     if (hour < 5) return 'Boa madrugada';
     if (hour < 12) return 'Bom dia';
     if (hour < 18) return 'Boa tarde';
@@ -56,12 +57,12 @@ export function Dashboard() {
         <div>
           {isLoadingProfile ? (
             <div className="space-y-1.5">
-              <Skeleton className="h-8 w-md" />
+              <Skeleton className="h-8 md:w-md" />
               <Skeleton className="h-4 w-64" />
             </div>
           ) : (
             <>
-              <h1 className="text-3xl font-bold tracking-tight">
+              <h1 className="text-2xl font-bold tracking-tight md:text-3xl">
                 {greeting()},{' '}
                 <span className="text-primary">
                   {profile?.name
@@ -71,10 +72,10 @@ export function Dashboard() {
                 </span>
               </h1>
               <div className="flex justify-between">
-                <p className="text-muted-foreground text-sm">
+                <p className="text-muted-foreground text-xs md:text-sm">
                   Dashboard: resumo das suas finanças.
                 </p>
-                <span className="text-muted-foreground text-xs">
+                <span className="text-muted-foreground text-right text-xs">
                   {datefns.format(date, 'dd/MM/yyyy HH:MM:ss', {
                     locale: ptBR,
                   })}
