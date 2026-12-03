@@ -23,9 +23,11 @@ import { ReceiptIcon } from '@phosphor-icons/react';
 export function Expenses() {
   const [searchParams, setSearchParams] = useSearchParams();
 
-  const expenseId = searchParams.get('expenseId');
-  const expenseName = searchParams.get('expenseName');
-  const category = searchParams.get('category');
+  const expenseId = searchParams.get('expenseId') || '';
+  const expenseName = searchParams.get('expenseName') || '';
+  const category = searchParams.get('category') || '';
+
+  console.log(expenseName);
 
   const pageIndex = z.coerce
     .number()

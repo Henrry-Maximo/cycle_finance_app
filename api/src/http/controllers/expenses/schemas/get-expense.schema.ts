@@ -2,11 +2,11 @@ import { firstDayMonth, today } from "@/lib/date-current";
 import z from "zod";
 
 export const getExpenseQuerySchema = z.object({
-  expense: z.string().optional().meta({ example: "pães" }),
-  category: z.string().optional().meta({ example: "alimentação" }),
+  expenseName: z.string().optional().meta({ example: "pães" }),
+  categoryName: z.string().optional().meta({ example: "alimentação" }),
   from: z.coerce.date().optional().meta({ example: firstDayMonth }),
   to: z.coerce.date().optional().meta({ example: today }),
-  pageIndex: z.coerce.number().meta({ example: 0 }),
+  pageIndex: z.coerce.number().meta({ example: 0 }).default(0),
 });
 
 export const getExpenseResponseSchema = {
@@ -37,7 +37,7 @@ export const getExpenseResponseSchema = {
         }),
       ),
       meta: z.object({
-        pageIndex: z.number(),
+        pageIndex: z.coerce.number().default(0),
         perPage: z.number().meta({ example: 10 }),
         totalCount: z.number(),
         totalPages: z.number(),
