@@ -27,8 +27,6 @@ export function Expenses() {
   const expenseName = searchParams.get('expenseName') || '';
   const category = searchParams.get('category') || '';
 
-  console.log(expenseName);
-
   const pageIndex = z.coerce
     .number()
     .transform((page) => page - 1)
