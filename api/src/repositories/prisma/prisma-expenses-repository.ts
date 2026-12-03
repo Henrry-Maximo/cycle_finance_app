@@ -56,6 +56,7 @@ export class PrismaExpensesRepository implements ExpensesRepository {
     to: Date,
     perPage: number,
     pageIndex: number,
+    expenseId?: string,
     expenseName?: string,
     categoryName?: string,
   ) {
@@ -66,6 +67,11 @@ export class PrismaExpensesRepository implements ExpensesRepository {
         user_id: {
           equals: user_id,
         },
+        ...(expenseId && {
+          id: {
+            equals: expenseId,
+          },
+        }),
         ...(expenseName && {
           title: {
             contains: expenseName,

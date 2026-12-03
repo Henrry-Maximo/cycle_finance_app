@@ -6,6 +6,7 @@ import { ResourceNotFoundError } from "./errors/resource-not-found-error";
 
 interface FetchExpensesUseCaseRequest {
   userId: string;
+  expenseId?: string;
   expenseName?: string;
   categoryName?: string;
   from?: Date;
@@ -34,6 +35,7 @@ export class FetchExpensesUseCase {
 
   async execute({
     userId,
+    expenseId,
     expenseName,
     categoryName,
     from,
@@ -56,6 +58,7 @@ export class FetchExpensesUseCase {
       toEndDate,
       perPage,
       pageIndex,
+      expenseId,
       expenseName,
       categoryName,
     );

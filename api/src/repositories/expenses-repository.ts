@@ -10,6 +10,7 @@ export interface ExpensesRepository {
     to: Date | undefined,
     perPage: number,
     pageIndex: number,
+    expenseId?: string,
     expenseName?: string,
     categoryName?: string,
   ): Promise<Expense[]>;

@@ -2,6 +2,10 @@ import { firstDayMonth, today } from "@/lib/date-current";
 import z from "zod";
 
 export const getExpenseQuerySchema = z.object({
+  expenseId: z
+    .string()
+    .optional()
+    .meta({ example: "01a131f5-d211-76fb-a1eb-14c9d2af3651" }),
   expenseName: z.string().optional().meta({ example: "pães" }),
   categoryName: z.string().optional().meta({ example: "alimentação" }),
   from: z.coerce.date().optional().meta({ example: firstDayMonth }),

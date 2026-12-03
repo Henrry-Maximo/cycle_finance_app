@@ -5,7 +5,7 @@ import { makeFetchExpensesUseCase } from "@/use-cases/factories/make-fetch-expen
 import { getExpenseQuerySchema } from "./schemas/get-expense.schema";
 
 export async function fetchExpenses(req: FastifyRequest, reply: FastifyReply) {
-  const { expenseName, categoryName, from, to, pageIndex } =
+  const { expenseId, expenseName, categoryName, from, to, pageIndex } =
     getExpenseQuerySchema.parse(req.query);
 
   try {
@@ -14,6 +14,7 @@ export async function fetchExpenses(req: FastifyRequest, reply: FastifyReply) {
     const { expenses, meta } = await fetchExpensesUseCase.execute({
       userId: req.user.sub,
       pageIndex,
+      ...(expenseId && { expenseId }),
       ...(expenseName && { expenseName }),
       ...(categoryName && { categoryName }),
       ...(from && { from }),
