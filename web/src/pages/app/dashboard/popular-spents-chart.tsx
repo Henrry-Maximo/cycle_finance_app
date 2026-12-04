@@ -48,7 +48,7 @@ export function PopularSpentsChart() {
     <Card className="md:col-span-3">
       <CardHeader className="pb-8">
         <div className="flex items-center justify-between">
-          <CardTitle className="text-base font-medium">
+          <CardTitle className="text-sm font-medium md:text-base">
             Categorias populares
           </CardTitle>
           <TrendUpIcon className="text-muted-foreground h-4 w-4" />

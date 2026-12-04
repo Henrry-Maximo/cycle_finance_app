@@ -71,7 +71,7 @@ export function Dashboard() {
                     .join(' ')}
                 </span>
               </h1>
-              <div className="flex justify-between">
+              <div className="mt-2 flex justify-between md:mt-0">
                 <p className="text-muted-foreground text-xs md:text-sm">
                   Dashboard: resumo das suas finanças.
                 </p>
