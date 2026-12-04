@@ -9,7 +9,7 @@ export function AppContent() {
   const { open, setOpen } = useSidebar();
 
   return (
-    <div className="flex min-h-screen flex-col antialiased">
+    <div className="flex h-screen flex-col overflow-hidden antialiased">
       {open && (
         <div
           className="fixed inset-0 z-9 bg-black/10 backdrop-blur-sm"
@@ -22,7 +22,7 @@ export function AppContent() {
         <Header />
       </div>
 
-      <main className="flex flex-1 flex-col gap-4 p-8 pt-6">
+      <main className="flex flex-1 flex-col gap-4 overflow-auto p-8 pt-6">
         <Outlet />
       </main>
 
@@ -33,7 +33,7 @@ export function AppContent() {
 
 export function AppLayout() {
   return (
-    <SidebarProvider className="flex flex-col" defaultOpen={false} >
+    <SidebarProvider className="flex flex-col" defaultOpen={false}>
       <AppContent />
     </SidebarProvider>
   );
