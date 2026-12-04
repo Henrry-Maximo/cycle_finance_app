@@ -55,15 +55,15 @@ export function SpentChart() {
   return (
     <Card className="md:col-span-6">
       <CardHeader className="flex flex-col justify-between gap-4 pb-8 md:flex-row md:items-center md:gap-0">
-        <div className="space-y-1">
+        <div className="flex-1 space-y-1 md:w-full">
           <CardTitle className="text-sm font-medium md:text-base">
             Gasto no período
           </CardTitle>
           <CardDescription>Gasto diário no período</CardDescription>
         </div>
 
-        <div className="flex w-full flex-col items-center gap-3 md:flex-row">
-          {!isMobile && <Label>Período</Label>}
+        <div className="flex w-full flex-col items-center gap-3 md:w-auto md:flex-row">
+          {!isMobile && <Label>Período:</Label>}
           <DateRangePicker
             disabled={isLoading}
             date={dateRange}
