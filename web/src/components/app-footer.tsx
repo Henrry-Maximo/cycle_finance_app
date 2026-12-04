@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="mt-8 border-t border-zinc-800 px-4 py-6 md:px-24">
+    <footer className="border-t border-zinc-800 px-4 py-6 md:px-24">
       <div className="flex flex-col items-center justify-between gap-2 text-center md:flex-row md:text-left">
         <p className="text-xs text-zinc-500 md:text-sm">
           © {new Date().getFullYear()} Cycle Finance. Todos os direitos

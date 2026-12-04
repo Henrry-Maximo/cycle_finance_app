@@ -62,8 +62,15 @@ export function PopularSpentsChart() {
           </div>
         ) : popularCategories && popularCategories.length > 0 ? (
           hasExpenses ? (
-            <ResponsiveContainer width="100%" height={240}>
-              <PieChart style={{ fontSize: 12 }}>
+            <ResponsiveContainer
+              width="100%"
+              height={260}
+              className="[&_.recharts-surface]:overflow-visible"
+            >
+              <PieChart
+                style={{ fontSize: 12 }}
+                margin={{ top: 16, right: 48, bottom: 16, left: 48 }}
+              >
                 <Pie
                   data={chartData}
                   dataKey="count"
@@ -88,6 +95,8 @@ export function PopularSpentsChart() {
                     index,
                   }) => {
                     const RADIAN = Math.PI / 180;
+
+                    // encosta um pouco mais o rótulo no anel (8px)
                     const radius =
                       12 + innerRadius + (outerRadius - innerRadius);
                     const x = cx + radius * Math.cos(-midAngle! * RADIAN);
@@ -97,23 +106,24 @@ export function PopularSpentsChart() {
                       <text
                         x={x}
                         y={y}
-                        className="fill-muted-foreground text-xs"
+                        className="fill-muted-foreground text-[12px] md:text-[10px] lg:text-[14px]"
                         textAnchor={x > cx ? 'start' : 'end'}
                         dominantBaseline="central"
                       >
                         {popularCategories[index].name.length > 12
                           ? popularCategories[index].name
+                              .trim()
                               .substring(0, 12)
                               .concat('...')
                           : popularCategories[index].name}{' '}
-                        ({value})
+                        ({value}){/* {labelText} ({value}) */}
                       </text>
                     );
                   }}
                   cursor="pointer"
-                  outerRadius={86} // termina
-                  innerRadius={64} // começa
-                  strokeWidth={8}
+                  outerRadius={74} // termina
+                  innerRadius={52} // começa
+                  strokeWidth={5}
                   // fill={colors.emerald['500']}
                 />
               </PieChart>
