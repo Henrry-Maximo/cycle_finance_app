@@ -25,7 +25,7 @@ const messages = [
 function Coin({ style, gif }: { style: React.CSSProperties; gif: string }) {
   return (
     <span
-      className="pointer-events-none fixed animate-bounce text-2xl"
+      className="pointer-events-none fixed z-10 animate-bounce text-2xl"
       style={style}
     >
       <img src={gif} className="h-32 w-82" />
@@ -49,7 +49,7 @@ export function NotFound() {
   }));
 
   return (
-    <div className="flex h-screen flex-1 flex-col items-center justify-center gap-4">
+    <div className="flex h-screen w-full flex-1 flex-col items-center justify-center gap-4">
       {chaos &&
         coins.map((c) => <Coin key={c.id} style={c.style} gif={c.gif} />)}
 

@@ -87,10 +87,10 @@ export function ExpenseTableFilters() {
 
   return (
     <form className="w-full" onSubmit={handleSubmit(handleFilter)}>
-      <div className="flex w-full flex-col gap-4 md:flex-row md:items-center">
-        <span className="shrink-0 text-sm font-semibold">Filtros:</span>
+      <div className="flex w-full flex-col gap-4 lg:flex-row lg:items-center">
+        <span className="shrink-0 text-xs font-light md:text-sm">Filtros:</span>
 
-        <div className="flex w-full flex-col gap-2 md:flex-row">
+        <div className="flex w-full flex-col gap-2 sm:flex-row">
           <Input
             placeholder="ID da despesa"
             className="h-8 w-full md:w-32"

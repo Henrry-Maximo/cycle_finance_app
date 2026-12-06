@@ -74,7 +74,9 @@ export function Expenses() {
       <Helmet title="Despesas" />
 
       <div className="flex flex-1 flex-col gap-4">
-        <h1 className="text-3xl font-bold tracking-tight">Despesas</h1>
+        <h1 className="text-lg font-bold tracking-tight md:text-3xl">
+          Despesas
+        </h1>
         <div className="flex flex-1 flex-col space-y-2.5">
           <ExpenseTableFilters />
 

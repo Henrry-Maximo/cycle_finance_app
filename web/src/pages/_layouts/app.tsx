@@ -17,12 +17,12 @@ export function AppContent() {
         />
       )}
 
-      <div className="flex flex-row">
+      <div className="flex shrink-0 flex-row">
         <AppSidebar />
         <Header />
       </div>
 
-      <main className="flex flex-1 flex-col gap-4 overflow-auto p-8 pt-6">
+      <main className="flex flex-1 flex-col gap-4 overflow-x-hidden overflow-y-auto p-8 pt-6">
         <Outlet />
       </main>
 
