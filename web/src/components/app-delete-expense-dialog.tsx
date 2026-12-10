@@ -18,7 +18,7 @@ export function DeleteExpensesDialog() {
   return (
     <DialogContent className="sm:max-w-sm">
       <DialogHeader>
-        <DialogTitle>
+        <DialogTitle className="w-62">
           Você tem certeza que deseja excluir a despesa?
         </DialogTitle>
         <DialogDescription>

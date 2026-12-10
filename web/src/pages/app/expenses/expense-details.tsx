@@ -34,9 +34,11 @@ interface ExpenseDetailsProps {
 
 export function ExpenseDetails({ expense }: ExpenseDetailsProps) {
   return (
-    <DialogContent className="sm:max-w-3xl">
+    <DialogContent className="w-full overflow-auto sm:max-w-3xl">
       <DialogHeader>
-        <DialogTitle>ID: {expense.id ?? ''}</DialogTitle>
+        <DialogTitle className="w-62 md:w-full">
+          ID: {expense.id ?? ''}
+        </DialogTitle>
         <DialogDescription>Detalhes da despesa</DialogDescription>
       </DialogHeader>
 
@@ -49,7 +51,7 @@ export function ExpenseDetails({ expense }: ExpenseDetailsProps) {
                 <div className="flex items-center justify-end gap-2">
                   <span className="h-2 w-2 rounded-full bg-slate-400" />
                   <span className="text-muted-foreground font-medium">
-                    {expense.category_id ?? ''}
+                    {expense.category_id.slice(0, 14) ?? ''}
                   </span>
                 </div>
               </TableCell>
@@ -105,13 +107,17 @@ export function ExpenseDetails({ expense }: ExpenseDetailsProps) {
           </TableBody>
         </Table>
 
-        <Table>
+        <Table className="text-xs sm:text-sm">
           <TableHeader>
             <TableRow>
               <TableHead>Produto</TableHead>
               <TableHead className="text-right">Preço</TableHead>
-              <TableHead className="text-right">Estado/Município</TableHead>
-              <TableHead className="text-right">Descrição</TableHead>
+              <TableHead className="hidden text-right sm:table-cell">
+                Estado/Município
+              </TableHead>
+              <TableHead className="hidden text-right sm:table-cell">
+                Descrição
+              </TableHead>
             </TableRow>
           </TableHeader>
 
@@ -124,10 +130,10 @@ export function ExpenseDetails({ expense }: ExpenseDetailsProps) {
                   currency: 'BRL',
                 })}
               </TableCell>
-              <TableCell className="text-right leading-tight whitespace-pre-line">
+              <TableCell className="hidden text-right leading-tight whitespace-pre-line sm:table-cell">
                 {expense.source ?? expense.source!.replace(' / ', '\n')}
               </TableCell>
-              <TableCell className="max-w-md text-right wrap-break-word whitespace-normal">
+              <TableCell className="hidden max-w-md text-right wrap-break-word whitespace-normal sm:table-cell">
                 {expense.description ?? ''}
               </TableCell>
             </TableRow>
