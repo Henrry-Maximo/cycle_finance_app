@@ -4,8 +4,6 @@ import { Helmet } from 'react-helmet-async';
 import { ExpenseForm } from './expense-form';
 import { UploadFileForm } from './upload-file-form';
 import type { ExpenseAnalyzeResponse } from '@/api/expense-analyze';
-import { Button } from '@/components/ui/button';
-import { Separator } from '@/components/ui/separator';
 
 export function Scan() {
   const [isSubmitFileUpload, setIsSubmitFileUpload] = useState(false);
@@ -17,10 +15,12 @@ export function Scan() {
     <>
       <Helmet title="Scan" />
 
-      <div className="flex flex-col gap-4">
-        <h1 className="text-3xl font-bold tracking-tight">Escanear</h1>
-        {isSubmitFileUpload && (
-          <p className="text-muted-foreground text-xs/relaxed">
+      <div className="flex flex-1 flex-col md:gap-4">
+        <h1 className="text-lg font-bold tracking-tight md:text-3xl">
+          Escanear
+        </h1>
+        {true && (
+          <p className="text-muted-foreground text-xs/relaxed md:text-sm">
             Alguns campos não podem ser editados, é necessário gerar uma nova
             análise.
           </p>
@@ -48,41 +48,19 @@ export function Scan() {
               setExtracted(data);
               setIsSubmitFileUpload(true);
             }}
+            onManual={() => {
+              setExtracted({
+                store: '',
+                cpfOrCNPJ: '',
+                stateOrCity: '',
+                amount: 0,
+                code: '',
+                date: new Date().toISOString(),
+              });
+              setIsSubmitFileUpload(true);
+            }}
           />
         )}
-
-        {!isSubmitFileUpload && !extracted && (
-          <div className="flex w-full justify-center">
-            <div className="flex w-44 items-center justify-center gap-2">
-              <Separator orientation="horizontal" className="w-2"></Separator>
-              <span>OU</span>
-              <Separator orientation="horizontal" className="w-2"></Separator>
-            </div>
-          </div>
-        )}
-
-        <div className="flex w-full items-center justify-center gap-2">
-          {!isSubmitFileUpload && !extracted && (
-            <Button
-              type="button"
-              variant="ghost"
-              className="h-8 w-full cursor-pointer hover:border-2 hover:border-zinc-100 md:w-auto"
-              onClick={() => {
-                setExtracted({
-                  store: '',
-                  cpfOrCNPJ: '',
-                  stateOrCity: '',
-                  amount: 0,
-                  code: '',
-                  date: new Date().toISOString(),
-                });
-                setIsSubmitFileUpload(true);
-              }}
-            >
-              Cadastro Manual
-            </Button>
-          )}
-        </div>
       </div>
     </>
   );

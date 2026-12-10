@@ -12,6 +12,7 @@ import { Button } from '@/components/ui/button';
 
 import './upload-file-form.style.css';
 import { zodResolver } from '@hookform/resolvers/zod';
+import { Separator } from '@/components/ui/separator';
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 const expenseAnalyzeProps = z.object({
@@ -27,9 +28,10 @@ type ExpenseAnalyzeOutput = z.output<typeof expenseAnalyzeProps>;
 
 type Props = {
   onSuccess: (data: ExpenseAnalyzeResponse) => void;
+  onManual: () => void;
 };
 
-export function UploadFileForm({ onSuccess }: Props) {
+export function UploadFileForm({ onSuccess, onManual }: Props) {
   const [previewUrl, setPreviewUrl] = useState<string>('');
 
   const {
@@ -62,12 +64,12 @@ export function UploadFileForm({ onSuccess }: Props) {
   // };
 
   return (
-    <div className="flex flex-col items-center justify-center gap-8">
-      <header className="flex flex-col gap-2 text-center">
+    <div className="flex flex-1 flex-col items-center justify-center gap-4">
+      <header className="mt-4 flex flex-col gap-2 text-center md:mt-0">
         <h1 className="text-accent-foreground text-3xl font-semibold tracking-tight">
           Faça o upload!
         </h1>
-        <p className="text-muted-foreground text-sm">
+        <p className="text-muted-foreground text-xs/relaxed md:text-sm">
           Anexe seu comprovante de compra para análise.
         </p>
       </header>
@@ -116,15 +118,44 @@ export function UploadFileForm({ onSuccess }: Props) {
         {errors.file && <div>Erro: {errors.file.message}</div>}
 
         {previewUrl && (
-          <Button
-            type="submit"
-            disabled={isSubmitting}
-            className="text-foreground h-11 w-full max-w-sm bg-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-200 hover:text-blue-700 active:scale-[0.98] dark:bg-zinc-900 dark:hover:border-blue-800"
-          >
-            Enviar para Análise
-          </Button>
+          <div className="flex w-full flex-col items-center justify-center gap-2 md:w-auto md:flex-row md:gap-4">
+            <Button
+              type="submit"
+              disabled={isSubmitting}
+              className="text-foreground h-11 w-full max-w-sm bg-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-200 hover:text-blue-700 active:scale-[0.98] dark:bg-zinc-900 dark:hover:border-blue-800"
+            >
+              Enviar para Análise
+            </Button>
+            <Button
+              type="button"
+              disabled={isSubmitting}
+              variant="destructive"
+              className="text-foreground h-11 w-full max-w-sm bg-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-red-600 hover:bg-zinc-200 hover:text-red-700 active:scale-[0.98] dark:bg-zinc-900 dark:hover:border-red-800"
+              onClick={() => setPreviewUrl('')}
+            >
+              Descartar
+            </Button>
+          </div>
         )}
       </form>
+      <div className="flex w-full justify-center">
+        <div className="flex w-28 items-center justify-center gap-2 md:w-44">
+          <Separator orientation="horizontal" className="w-0.5 md:w-2" />
+          <span>OU</span>
+          <Separator orientation="horizontal" className="w-0.5 md:w-2" />
+        </div>
+      </div>
+
+      <div className="flex w-full items-center justify-center gap-2">
+        <Button
+          type="button"
+          variant="ghost"
+          className="h-8 w-full cursor-pointer hover:border-2 hover:border-zinc-100 md:w-auto"
+          onClick={onManual}
+        >
+          Cadastro Manual
+        </Button>
+      </div>
     </div>
   );
 }
