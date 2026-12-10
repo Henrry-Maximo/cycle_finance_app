@@ -16,6 +16,7 @@ import { ProtectedRoute } from './ProtectedRoute';
 import { TermsLicenseApi } from './pages/app/terms-license-api';
 import { ServiceLayout } from './pages/_layouts/service';
 import { Content } from './pages/landing/content';
+import { SidebarProvider } from './components/ui/sidebar';
 
 export const router = createBrowserRouter([
   {
@@ -25,7 +26,14 @@ export const router = createBrowserRouter([
     children: [
       {
         path: '/',
-        element: <AppLayout />,
+        element: (
+          <SidebarProvider
+            className="flex h-screen flex-col overflow-hidden"
+            defaultOpen={false}
+          >
+            <AppLayout />
+          </SidebarProvider>
+        ),
         children: [
           {
             path: '/',
@@ -75,13 +83,13 @@ export const router = createBrowserRouter([
     children: [
       {
         path: '/home',
-        element: <Content />
-      }
-    ]
+        element: <Content />,
+      },
+    ],
   },
   {
     path: 'terms-of-api',
-    element: <TermsLicenseApi />
+    element: <TermsLicenseApi />,
   },
   {
     path: '*',
