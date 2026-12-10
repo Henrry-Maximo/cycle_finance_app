@@ -24,13 +24,13 @@ export function Pagination({
   // const pages = Math.ceil(totalCount / perPage) || 1; // ceil: realiza o arredondamento pra cima
 
   return (
-    <div className="flex items-center justify-between">
-      <span className="text-muted-foreground text-sm">
+    <div className="flex flex-col items-center justify-between gap-4 md:flex-row md:pr-4 md:pl-4">
+      <span className="text-muted-foreground text-xs md:text-sm">
         Total de {totalCount} item(s)
       </span>
 
-      <div className="flex items-center gap-6 lg:gap-8">
-        <div className="text-sm font-medium">
+      <div className="flex items-center justify-between gap-6 md:justify-items-normal lg:gap-8">
+        <div className="text-xs font-medium md:text-sm">
           Página {pageIndex + 1} de {totalPages}
         </div>
 
