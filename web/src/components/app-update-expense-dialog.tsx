@@ -66,7 +66,7 @@ export function UpdateExpenseDialog() {
   }
 
   return (
-    <DialogContent className="sm:max-w-md">
+    <DialogContent className="h-124 overflow-auto sm:max-w-md md:h-172">
       <DialogHeader>
         <DialogTitle>Editar despesa</DialogTitle>
       </DialogHeader>
@@ -112,18 +112,22 @@ export function UpdateExpenseDialog() {
 
         <Separator />
 
-        <DialogFooter>
+        <DialogFooter className="flex flex-row justify-center md:h-18 md:flex-col">
           <DialogClose asChild>
             <Button
               variant="outline"
               disabled={isPending}
-              className="cursor-pointer"
+              className="flex flex-1 cursor-pointer"
               type="button"
             >
               Cancelar
             </Button>
           </DialogClose>
-          <Button type="submit" disabled={isPending} className="cursor-pointer">
+          <Button
+            type="submit"
+            disabled={isPending}
+            className="flex flex-1 cursor-pointer"
+          >
             {isPending && <SpinnerBallIcon className="h-3 w-3 animate-spin" />}
             Salvar
           </Button>
