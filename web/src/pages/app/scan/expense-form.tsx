@@ -156,7 +156,7 @@ export function ExpenseForm({
         className="flex w-md flex-col items-center justify-center pt-4 md:w-full"
         onSubmit={handleSubmit(handleRegisterExpense)}
       >
-        <Card className="md:grid-cols-0 grid w-full grid-rows-3 gap-8 px-4 md:grid-rows-2">
+        <Card className="grid w-full grid-rows-3 gap-8 px-4 md:flex md:flex-row">
           <Field>
             <FieldLabel
               htmlFor="title"
@@ -223,7 +223,7 @@ export function ExpenseForm({
 
         {/* <Separator /> */}
 
-        <Card className="md:grid-cols-0 grid w-full grid-rows-2 gap-8 px-4 md:grid-rows-2">
+        <Card className="md:grid-cols-0 grid w-full grid-rows-2 gap-8 px-4 md:flex md:grid-rows-2 md:flex-row">
           <Field>
             <FieldLabel
               htmlFor="enterprise"
