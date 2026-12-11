@@ -99,7 +99,7 @@ export function StoreCategoriesDialog() {
   }
 
   return (
-    <DialogContent className="h-152 w-full overflow-auto">
+    <DialogContent className="max-h-[90vh] overflow-auto sm:max-w-2xl">
       <DialogHeader>
         <DialogTitle>Gerencimaneto de Categorias</DialogTitle>
         <DialogDescription>Informações acerca das categorias</DialogDescription>
@@ -111,8 +111,8 @@ export function StoreCategoriesDialog() {
           onSubmit={handleSubmit(handleRegisterCategory)}
         >
           <div className="space-y-4 py-4">
-            <div className="grid-cols-0 grid grid-rows-2 items-center gap-4 md:grid-cols-4">
-              <Label htmlFor="title" className="text-left">
+            <div className="flex flex-col items-start gap-2 px-2 md:grid-cols-4">
+              <Label htmlFor="title" className="px-2 text-left">
                 Nome
               </Label>
               <div className="col-span-3">
@@ -136,8 +136,8 @@ export function StoreCategoriesDialog() {
               </div>
             </div>
 
-            <div className="grid grid-rows-2 items-center gap-4 md:grid-cols-4">
-              <Label htmlFor="description" className="text-left">
+            <div className="flex flex-col items-start gap-2 px-2 md:grid-cols-4">
+              <Label htmlFor="description" className="px-2 text-left">
                 Descrição
               </Label>
               <div className="col-span-3">
