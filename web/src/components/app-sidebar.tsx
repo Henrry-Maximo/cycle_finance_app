@@ -32,6 +32,7 @@ import logoWhite from '@/assets/logo_white.png';
 import { useTheme } from './theme/theme-provider';
 import { useNavigate } from 'react-router-dom';
 import { env } from '@/env';
+import { useState } from 'react';
 
 export function AppSidebar() {
   const sidebar = useSidebar();
@@ -39,6 +40,7 @@ export function AppSidebar() {
   const { theme } = useTheme();
   const currentLogo = theme === 'dark' ? logoDark : logoWhite;
   const platformVersion = env.VITE_API_VERSION;
+  const [openCategories, setOpenCategories] = useState(false);
 
   const { data: profile, isLoading: isLoadingProfile } = useQuery({
     queryKey: ['profile'], // chave identificadora da requisição (assim utiliza o cache)
@@ -47,7 +49,7 @@ export function AppSidebar() {
   });
 
   return (
-    <Dialog>
+    <Dialog open={openCategories} onOpenChange={setOpenCategories}>
       <Sidebar className="border-gay-400 border-r-2">
         <SidebarHeader className="flex flex-row pt-4 pb-2 pl-4">
           <img
@@ -119,17 +121,17 @@ export function AppSidebar() {
                   </Button>
                 </SidebarMenuButton>
 
-                <DialogTrigger asChild>
-                  <SidebarMenuButton>
-                    <Button
-                      variant="ghost"
-                      className="w-full cursor-pointer justify-start"
-                    >
-                      <TagIcon className="mr-2 h-4 w-4" />
-                      <span>Categorias</span>
-                    </Button>
-                  </SidebarMenuButton>
-                </DialogTrigger>
+                <SidebarMenuButton
+                  onClick={() => {
+                    sidebar.setOpen(false);
+                    setTimeout(() => setOpenCategories(true), 300);
+                  }}
+                >
+                  <Button variant="ghost" className="w-full cursor-pointer justify-start">
+                    <TagIcon className="mr-2 h-4 w-4" />
+                    <span>Categorias</span>
+                  </Button>
+                </SidebarMenuButton>
               </SidebarMenuItem>
             </SidebarMenu>
 

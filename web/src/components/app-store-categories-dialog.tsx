@@ -99,7 +99,7 @@ export function StoreCategoriesDialog() {
   }
 
   return (
-    <DialogContent className="sm:max-w-3xl">
+    <DialogContent className="h-152 w-full overflow-auto">
       <DialogHeader>
         <DialogTitle>Gerencimaneto de Categorias</DialogTitle>
         <DialogDescription>Informações acerca das categorias</DialogDescription>
@@ -111,7 +111,7 @@ export function StoreCategoriesDialog() {
           onSubmit={handleSubmit(handleRegisterCategory)}
         >
           <div className="space-y-4 py-4">
-            <div className="grid grid-cols-4 items-center gap-4">
+            <div className="grid-cols-0 grid grid-rows-2 items-center gap-4 md:grid-cols-4">
               <Label htmlFor="title" className="text-left">
                 Nome
               </Label>
@@ -136,7 +136,7 @@ export function StoreCategoriesDialog() {
               </div>
             </div>
 
-            <div className="grid grid-cols-4 items-center gap-4">
+            <div className="grid grid-rows-2 items-center gap-4 md:grid-cols-4">
               <Label htmlFor="description" className="text-left">
                 Descrição
               </Label>
@@ -196,7 +196,9 @@ export function StoreCategoriesDialog() {
                 <TableRow>
                   {/* <TableHead className="w-24">ID</TableHead> */}
                   <TableHead className="w-12">Título</TableHead>
-                  <TableHead className="w-52">Descrição</TableHead>
+                  <TableHead className="hidden w-52 sm:table-cell">
+                    Descrição
+                  </TableHead>
                   <TableHead className="w-16">Criado há</TableHead>
                   <TableHead className="w-8"></TableHead>
                 </TableRow>
@@ -212,7 +214,7 @@ export function StoreCategoriesDialog() {
                       <TableCell className="font-medium">
                         {category.title}
                       </TableCell>
-                      <TableCell className="max-w-md wrap-break-word whitespace-normal">
+                      <TableCell className="hidden max-w-md wrap-break-word whitespace-normal sm:table-cell">
                         {category.description ? (
                           category.description
                         ) : (
