@@ -124,7 +124,7 @@ export function UploadFileForm({ onSuccess, onManual }: Props) {
               disabled={isSubmitting}
               className="text-foreground h-11 w-full max-w-sm bg-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-200 hover:text-blue-700 active:scale-[0.98] dark:bg-zinc-900 dark:hover:border-blue-800"
             >
-              Enviar para Análise
+              Analisar
             </Button>
             <Button
               type="button"

@@ -153,10 +153,10 @@ export function ExpenseForm({
   return (
     <div className="flex items-center justify-center">
       <form
-        className="flex flex-col items-center justify-center pt-4"
+        className="flex w-82 flex-col items-center justify-center pt-4 md:w-full"
         onSubmit={handleSubmit(handleRegisterExpense)}
       >
-        <Card className="grid w-full grid-cols-3 gap-8 px-4">
+        <Card className="md:grid-cols-0 grid w-full grid-rows-3 gap-8 px-4 md:grid-rows-2">
           <Field>
             <FieldLabel
               htmlFor="title"
@@ -223,7 +223,7 @@ export function ExpenseForm({
 
         {/* <Separator /> */}
 
-        <Card className="grid w-full grid-cols-2 gap-8 px-4">
+        <Card className="md:grid-cols-0 grid w-full grid-rows-2 gap-8 px-4 md:grid-rows-2">
           <Field>
             <FieldLabel
               htmlFor="enterprise"
@@ -417,7 +417,7 @@ export function ExpenseForm({
         </Card>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4">
-          <div className="flex w-full items-center justify-center gap-2">
+          <div className="flex w-full flex-col items-center justify-center gap-2 md:flex-row">
             <Button
               type="submit"
               // disabled={isSubmitting}
@@ -432,7 +432,7 @@ export function ExpenseForm({
                 setExtracted(null);
               }}
             >
-              Analisar Comprovante Novamente
+              Analisar Novamente
             </Button>
           </div>
 
