@@ -22,7 +22,7 @@ import {
 } from '@/components/ui/sidebar';
 
 import { Button } from './ui/button';
-import { Dialog, DialogTrigger } from './ui/dialog';
+import { Dialog } from './ui/dialog';
 import { Separator } from './ui/separator';
 import { Skeleton } from './ui/skeleton';
 import { StoreCategoriesDialog } from './app-store-categories-dialog';
