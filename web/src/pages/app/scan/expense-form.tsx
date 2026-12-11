@@ -421,12 +421,14 @@ export function ExpenseForm({
             <Button
               type="submit"
               // disabled={isSubmitting}
-              className="h-11 w-60 bg-zinc-900 text-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-800 hover:text-blue-400 active:scale-[0.98] sm:grid-cols-1 md:grid-cols-2"
+              className="h-11 w-60 shadow-sm transition-all hover:cursor-pointer hover:border-2 active:scale-[0.98] sm:grid-cols-1 md:grid-cols-2"
+              variant="outline"
             >
               Cadastrar Despesa
             </Button>
             <Button
-              className="h-11 w-60 bg-zinc-900 text-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-800 hover:text-blue-400 active:scale-[0.98] sm:grid-cols-1 md:grid-cols-2"
+              className="h-11 w-60 shadow-sm transition-all hover:cursor-pointer hover:border-2 active:scale-[0.98] sm:grid-cols-1 md:grid-cols-2"
+              variant="outline"
               onClick={() => {
                 setIsSubmitFileUpload(false);
                 setExtracted(null);
