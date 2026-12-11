@@ -153,7 +153,7 @@ export function ExpenseForm({
   return (
     <div className="flex items-center justify-center">
       <form
-        className="flex w-82 flex-col items-center justify-center pt-4 md:w-full"
+        className="flex w-md flex-col items-center justify-center pt-4 md:w-full"
         onSubmit={handleSubmit(handleRegisterExpense)}
       >
         <Card className="md:grid-cols-0 grid w-full grid-rows-3 gap-8 px-4 md:grid-rows-2">

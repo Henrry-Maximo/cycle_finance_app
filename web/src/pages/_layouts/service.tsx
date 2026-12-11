@@ -7,10 +7,10 @@ import logoWhite from '@/assets/logo_white.png';
 
 export function ServiceLayout() {
   const FOCO =
-  'rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background';
+    'rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background';
 
   return (
-    <div className="bg-background text-foreground min-h-screen antialiased">
+    <div className="bg-background text-foreground h-screen overflow-y-auto antialiased">
       <a
         href="#conteudo"
         className="bg-primary text-primary-foreground sr-only rounded-md px-3 py-2 focus:not-sr-only focus:absolute focus:top-2 focus:left-2"
