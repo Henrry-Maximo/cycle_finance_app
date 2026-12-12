@@ -139,14 +139,17 @@
 - [x] Contruír ladingpage de apresentação do produto;
 - [x] Adicionar recaptcha na tela de cadastro de usuários para evitar bot;
 - [x] Adicionar relógio visual no dashboard;
-- [ ] Ajustar responsividade dos componentes;
+- [x] Ajustar responsividade dos componentes;
 - [x] Corrigir filtros na pesquisa de despesas;
-- [ ] Adicionar versão da plataforma na interface e API;
+- [x] Adicionar versão da plataforma na interface e API;
+- [x] Adicionar dialog dos "termos de uso e política de privacidade"
 - [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
-- [ ] Personalizar alerta do checkbox (browser);
 - [ ] Adicionar verificador de autenticação para redicionar para home;
 - [ ] Verificar atualizações de informações de acordo com ações;
+- [ ] Icon modo dark com bug em mobile;
+- [ ] Sobreposição dos elementos nativos do browser no hud;
 - [ ] Inverter data do gráfico para padrão DD/MM/YEAR.
+- [ ] Personalizar alerta do checkbox (browser);
 
 ### Cobertura dos Testes Unitários
 
