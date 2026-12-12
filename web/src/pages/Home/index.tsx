@@ -7,8 +7,10 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { Dialog, DialogTrigger } from '@/components/ui/dialog';
 import { Link } from 'react-router-dom';
 import { TypeAnimation } from 'react-type-animation';
+import { TermsLicense } from '../app/terms-license';
 
 export function Home() {
   const SEQUENCIA = [
@@ -155,16 +157,18 @@ export function Home() {
             <h2 className="text-2xl font-bold tracking-tight md:text-3xl">
               Seus dados ficam protegidos
             </h2>
-            <p className="text-muted-foreground mt-4 text-sm leading-relaxed">
-              Leia nossos{' '}
-              <Link
-                to="/termos"
-                className={`text-primary font-medium underline underline-offset-4 ${FOCO}`}
-              >
-                termos de serviço e política de privacidade
-              </Link>
-              .
-            </p>
+            <Dialog>
+              <p className="mt-4 text-xs leading-relaxed text-muted-foreground md:text-sm">
+                Leia nossos{' '}
+                <DialogTrigger
+                  className={`text-primary font-medium underline underline-offset-4 ${FOCO}`}
+                >
+                Termos de serviço e política de privacidade
+                </DialogTrigger>
+              </p>
+              
+              <TermsLicense />
+            </Dialog>
           </div>
 
           <ul className="divide-y border-t">

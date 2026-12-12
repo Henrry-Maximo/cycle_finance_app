@@ -4,6 +4,8 @@ import { Button } from '@/components/ui/button';
 
 import logoDark from '@/assets/logo_dark.png';
 import logoWhite from '@/assets/logo_white.png';
+import { Dialog, DialogTrigger } from '@/components/ui/dialog';
+import { TermsLicense } from '../app/terms-license';
 
 export function ServiceLayout() {
   const FOCO =
@@ -66,12 +68,15 @@ export function ServiceLayout() {
             >
               Documentação da API
             </a>
-            <Link
-              to="/termos"
-              className={`hover:text-foreground transition-colors ${FOCO}`}
-            >
-              Termos de serviço e Privacidade
-            </Link>
+            <Dialog>
+              <DialogTrigger
+                className={`hover:text-foreground transition-colors ${FOCO}`}
+              >
+                Termos de serviço e política de privacidade
+              </DialogTrigger>
+
+              <TermsLicense />
+            </Dialog>
           </nav>
         </div>
       </footer>

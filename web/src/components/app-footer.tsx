@@ -1,6 +1,8 @@
 import { ScanIcon } from '@phosphor-icons/react';
 import { NavLink } from './app-nav-link';
 import { useIsMobile } from '@/hooks/use-mobile';
+import { Dialog, DialogTrigger } from './ui/dialog';
+import { TermsLicense } from '@/pages/app/terms-license';
 
 export function Footer() {
   const isMobile = useIsMobile();
@@ -14,14 +16,17 @@ export function Footer() {
               © {new Date().getFullYear()} Cycle Finance. Todos os direitos
               reservados.
             </p>
-            <div className="flex items-center gap-3 text-xs text-zinc-500">
-              <a
-                href="/termos"
-                className="underline-offset-4 hover:text-zinc-300 hover:underline"
+            <Dialog>
+              <div className="flex items-center gap-3 text-xs text-zinc-500">
+              <DialogTrigger
+                className="underline-offset-4 hover:text-zinc-300 hover:underline hover:cursor-pointer"
               >
-                Termos de Uso e Política de Privacidade
-              </a>
+                Termos de serviços e política de privacidade.
+              </DialogTrigger>
             </div>
+
+            <TermsLicense />
+            </Dialog>
           </div>
         ) : (
           <NavLink
