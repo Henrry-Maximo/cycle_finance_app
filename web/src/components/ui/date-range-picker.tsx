@@ -61,7 +61,7 @@ export function DateRangePicker({
             defaultMonth={date?.from}
             selected={date}
             onSelect={onDateChange}
-            numberOfMonths={isMobile ? 1 : 2}
+            numberOfMonths={1}
             disabled={disabled}
           />
         </PopoverContent>
