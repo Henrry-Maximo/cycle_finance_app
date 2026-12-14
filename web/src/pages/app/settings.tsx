@@ -50,11 +50,11 @@ export function Settings() {
     <>
       <Helmet title="Settings" />
 
-      <div className="flex flex-col gap-4">
-        <h1 className="text-3xl font-bold tracking-tight">Configurações</h1>
-      </div>
+      <h1 className="text-lg font-bold tracking-tight md:text-3xl">
+        Configurações
+      </h1>
 
-      <div className="space-y-6">
+      <div className="mt-4 space-y-6">
         <div className="flex flex-col md:grid md:grid-cols-4">
           <Card className="md:col-span-2">
             <CardHeader>
@@ -90,8 +90,8 @@ export function Settings() {
                     defaultValue={profile?.email}
                   />
                 </div>
-                <div className="flex justify-between gap-2">
-                  <Button variant="outline" disabled className="w-fit">
+                <div className="flex flex-col md:flex-row justify-between gap-2">
+                  <Button variant="outline" disabled className="w-full md:w-fit">
                     Atualizar perfil
                   </Button>
                   <DeleteMyAccountContext.Provider
@@ -99,7 +99,7 @@ export function Settings() {
                   >
                     <Dialog>
                       <DialogTrigger>
-                        <Button variant="destructive" className="w-fit">
+                        <Button variant="destructive" className="w-full md:w-fit">
                           Apagar minha conta
                         </Button>
                       </DialogTrigger>
