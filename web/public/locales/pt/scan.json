@@ -1,0 +1,44 @@
+{
+  "title": "Escanear",
+  "hint": "Alguns campos não podem ser editados, é necessário gerar uma nova análise.",
+  "upload": {
+    "title": "Faça o upload!",
+    "description": "Anexe seu comprovante de compra para análise.",
+    "analyze": "Analisar",
+    "discard": "Descartar",
+    "manual": "Cadastro Manual",
+    "or": "OU"
+  },
+  "form": {
+    "title": "Título",
+    "titlePlaceholder": "Digite o nome do produto(s)",
+    "description": "Descrição",
+    "descriptionPlaceholder": "Digite uma descrição para a despesa",
+    "date": "Data",
+    "enterprise": "Empresa",
+    "enterprisePlaceholder": "Digite o nome da empresa",
+    "enterpriseHint": "Empresa obtida através do comprovante",
+    "cnpj": "CNPJ",
+    "cnpjPlaceholder": "Digite o CNPJ da empresa",
+    "cnpjHint": "CNPJ obtido através do comprovante",
+    "source": "Estado/Município",
+    "sourcePlaceholder": "Digite o estado e a cidade",
+    "sourceHint": "Localização obtida através do comprovante",
+    "price": "Preço",
+    "priceHint": "Preço obtido através do comprovante",
+    "card": "Cartão",
+    "cardPlaceholder": "Digite os últimos 3 dígitos",
+    "cardHint": "Digítos do cartão obtido através do comprovante",
+    "category": "Categoria",
+    "categoryLoading": "Carregando categorias...",
+    "categoryPlaceholder": "Selecione uma categoria",
+    "categoryHint": "Escolha uma categoria",
+    "categoryWarning": "(é necessário realizar o cadastro com antecedência).",
+    "submit": "Cadastrar Despesa",
+    "reanalyze": "Analisar Novamente",
+    "submitHint": "Cheque as informações acima e só proceda com o cadastro se tudo estiver correto. Caso o contrário, peça uma nova análise."
+  },
+  "toast": {
+    "registerError": "Erro ao cadastrar despesa."
+  }
+}

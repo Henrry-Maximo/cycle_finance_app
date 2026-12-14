@@ -1,0 +1,22 @@
+{
+  "title": "Cadastre sua conta",
+  "subtitle": "Seja bem-vindo(a)! Informe seus dados para criar sua conta e utilizar hoje mesmo.",
+  "usernameLabel": "Usuário",
+  "emailLabel": "E-mail",
+  "passwordLabel": "Senha",
+  "forgotPassword": "Esqueceu a senha?",
+  "submit": "Cadastrar conta",
+  "terms": "Ao continuar, você concorda com nossos",
+  "termsLink": "termos de serviços e política de privacidade",
+  "hasAccount": "Já tem uma conta?",
+  "login": "Faça login",
+  "showPassword": "Mostrar senha",
+  "hidePassword": "Ocultar senha",
+  "toast": {
+    "success": "Usuário cadastrado com sucesso!",
+    "conflict": "Não foi possível concluir o cadastro. Se você já tem uma conta, faça login ou use \"Esqueceu a senha?\".",
+    "rateLimit": "Muitas tentativas. Aguarde um pouco e tente de novo.",
+    "invalid": "Verifique os dados informados.",
+    "error": "Erro ao cadastrar usuário."
+  }
+}

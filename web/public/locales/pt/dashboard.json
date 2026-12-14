@@ -1,0 +1,28 @@
+{
+  "greeting": {
+    "dawn": "Boa madrugada",
+    "morning": "Bom dia",
+    "afternoon": "Boa tarde",
+    "evening": "Boa noite"
+  },
+  "subtitle": "Dashboard: resumo das suas finanças.",
+  "cards": {
+    "dayTransactions": "Transações total (dia)",
+    "daySpent": "Gasto total (dia)",
+    "monthTransactions": "Transações total (mês)",
+    "monthSpent": "Gasto total (mês)",
+    "compareYesterday": "em relação a ontem",
+    "compareLastMonth": "em relação ao mês passado"
+  },
+  "spentChart": {
+    "title": "Gasto no período",
+    "description": "Gasto diário no período",
+    "period": "Período:",
+    "empty": "Nenhuma despesa cadastrada!"
+  },
+  "popularChart": {
+    "title": "Categorias populares",
+    "emptyExpenses": "Nenhuma despesa cadastrada!",
+    "emptyCategories": "Nenhuma categoria cadastrada!"
+  }
+}

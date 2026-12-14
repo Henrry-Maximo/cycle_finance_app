@@ -1,0 +1,36 @@
+{
+  "title": "Configurações",
+  "profile": {
+    "title": "Perfil",
+    "description": "Gerencie as informações básicas da sua conta.",
+    "nameLabel": "Nome",
+    "emailLabel": "E-mail",
+    "updateButton": "Atualizar perfil",
+    "deleteButton": "Apagar minha conta"
+  },
+  "security": {
+    "title": "Segurança",
+    "description": "Atualize sua senha de acesso.",
+    "currentPassword": "Senha Atual",
+    "newPassword": "Nova Senha",
+    "updateButton": "Alterar senha"
+  },
+  "ai": {
+    "title": "Integração com IA",
+    "description": "Insira sua chave de API para habilitar o processamento inteligente de notas e despesas.",
+    "apiKeyLabel": "Gemini API Key",
+    "apiKeyHint": "Sua chave é usada apenas para leitura de documentos via OCR.",
+    "saveButton": "Salvar chave de API"
+  },
+  "deleteAccount": {
+    "title": "Excluir conta",
+    "description": "Tem certeza? A conta e todos os dados cadastrados serão apagados permanentemente e de forma irreversível.",
+    "cancel": "Cancelar",
+    "confirm": "Excluir"
+  },
+  "toast": {
+    "deleteSuccess": "O usuário foi excluído com sucesso!",
+    "deleteError": "Erro ao excluir usuário. Tente novamente!",
+    "profileNotFound": "Perfil não encontrado."
+  }
+}

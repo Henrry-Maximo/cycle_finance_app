@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "description": "Registre despesas digitando ou enviando a foto do comprovante. O Cycle Finance organiza tudo e mostra seus gastos por dia, mês e período.",
+    "cta": "Criar conta",
+    "login": "Entrar na conta",
+    "alphaBadge": "Fase alpha",
+    "alphaDescription": "Algumas funcionalidades ainda estão em desenvolvimento."
+  },
+  "features": {
+    "title": "Registre, consulte e entenda seus gastos",
+    "manual": {
+      "title": "Registro manual",
+      "description": "Cadastre título, categoria, valor, fornecedor e data da despesa em poucos campos."
+    },
+    "scan": {
+      "title": "Leitura de comprovante",
+      "description": "Envie uma foto em JPEG ou PNG de até 5 MB. O sistema extrai as informações e sugere valores e datas."
+    },
+    "panel": {
+      "title": "Painel do gasto",
+      "description": "Veja o total do dia e do mês, o gasto diário no período e as categorias mais usadas."
+    },
+    "history": {
+      "title": "Histórico filtrado",
+      "description": "Filtre as despesas por período e categoria. A lista é paginada em 15 itens por página."
+    }
+  },
+  "howItWorks": {
+    "title": "Como funciona",
+    "step": "Passo",
+    "steps": [
+      {
+        "title": "Crie sua conta",
+        "description": "Cadastre-se com e-mail e senha. Se esquecer a senha, redefina pelo e-mail."
+      },
+      {
+        "title": "Registre seus gastos",
+        "description": "Digite a despesa ou envie o comprovante e revise os dados sugeridos."
+      },
+      {
+        "title": "Acompanhe no painel",
+        "description": "Veja totais, gráficos e categorias sempre que quiser."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Seus dados ficam protegidos",
+    "termsText": "Leia nossos",
+    "termsLink": "Termos de serviço e política de privacidade",
+    "items": [
+      "Senhas são guardadas em hash. Nem o administrador consegue vê-las.",
+      "A sessão usa JWT com refresh token e é encerrada ao apagar a conta.",
+      "Apagar a conta remove também todas as despesas e categorias vinculadas.",
+      "Sua chave da API Gemini é usada somente para leitura de comprovantes."
+    ]
+  },
+  "cta": {
+    "title": "Comece a acompanhar seus gastos.",
+    "register": "Criar conta",
+    "login": "Já tenho conta"
+  }
+}

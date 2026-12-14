@@ -1,0 +1,26 @@
+{
+  "notFound": {
+    "title": "Página não encontrada",
+    "chaos": "MODO CAOS ATIVADO",
+    "defaultMessage": "Parece que essa página foi cortada do orçamento.",
+    "backText": "Voltar para o",
+    "backToLogin": "Login",
+    "easterEgg": [
+      "Clicando não vai aparecer a página...",
+      "Sério, não vai.",
+      "Isso não está no orçamento.",
+      "Cada clique seu custa R$ 0,01.",
+      "Já somou quanto gastou clicando aqui?",
+      "Isso virou despesa recorrente.",
+      "Seu contador financeiro estaria desapontado.",
+      "Modo caos ativando em breve...",
+      "Última chance de parar.",
+      "Tudo bem, você pediu."
+    ]
+  },
+  "serverError": {
+    "title": "Erro no processamento!",
+    "backText": "Voltar para o",
+    "backToDashboard": "Dashboard"
+  }
+}

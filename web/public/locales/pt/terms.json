@@ -1,0 +1,78 @@
+{
+  "dialog": {
+    "title": "Termos de Uso",
+    "description": "Leia com atenção antes de utilizar a plataforma.",
+    "about": {
+      "title": "Sobre a plataforma",
+      "text": "O Cycle Finance é um sistema de gerenciamento financeiro que permite registrar despesas manualmente ou através da captura de comprovantes pela câmera do dispositivo. O sistema oferece visualizações e análises dos gastos por dia, mês e ano."
+    },
+    "usage": {
+      "title": "Uso da plataforma",
+      "text": "Ao utilizar o Cycle Finance, você concorda em usar a plataforma apenas para fins legítimos. É proibido:",
+      "items": [
+        "Usar a plataforma para fins ilegais ou não autorizados",
+        "Tentar acessar dados de outros usuários",
+        "Interferir no funcionamento adequado do serviço"
+      ]
+    },
+    "account": {
+      "title": "Conta e acesso",
+      "text": "Cada usuário é identificado por um JWT renovado automaticamente via refresh token. Ao deletar sua conta, todas as despesas e categorias vinculadas serão removidas permanentemente. O token de reset de senha expira em 15 minutos e só pode ser usado uma vez."
+    },
+    "privacy": {
+      "title": "Privacidade e dados",
+      "text": "O Cycle Finance coleta e armazena os seguintes dados fornecidos pelo usuário:",
+      "items": [
+        "Dados de cadastro: nome e e-mail",
+        "Dados financeiros: despesas registradas e suas categorias"
+      ],
+      "complement": "Esses dados são armazenados exclusivamente para uso do próprio usuário e não são compartilhados com terceiros, exceto no caso descrito abaixo."
+    },
+    "ai": {
+      "title": "Processamento de comprovantes por IA",
+      "text": "Ao utilizar a funcionalidade de escaneamento de comprovantes, a imagem enviada é transmitida ao modelo Gemini, desenvolvido pelo Google, exclusivamente para extração automática das informações do comprovante. Nenhuma imagem é armazenada pela plataforma após o processamento. O uso do Gemini está sujeito à",
+      "googlePolicy": "Política de Privacidade do Google"
+    },
+    "license": {
+      "title": "Licença do código-fonte",
+      "text": "O código-fonte é distribuído sob a licença MIT. Isso se aplica ao código em si, não ao serviço hospedado nem aos dados dos usuários."
+    },
+    "disclaimer": {
+      "title": "Isenção de responsabilidade",
+      "text": "A plataforma é fornecida \"no estado em que se encontra\", sem garantias de qualquer tipo. O autor não se responsabiliza por danos decorrentes do uso ou incapacidade de uso do serviço."
+    }
+  },
+  "api": {
+    "title": "Termos de Uso — Cycle Finance API",
+    "version": "Versão 1.0.0 · Em desenvolvimento",
+    "intro": "Ao utilizar a Cycle Finance API, você concorda com os termos descritos abaixo. Esta API é mantida por",
+    "usage": {
+      "title": "Uso Permitido",
+      "text": "A API deve ser utilizada apenas para fins legítimos. É proibido:",
+      "items": [
+        "Usar a API para fins ilegais ou não autorizados",
+        "Interferir no funcionamento adequado do serviço",
+        "Tentar acessar dados de outros usuários"
+      ]
+    },
+    "privacy": {
+      "title": "Privacidade e Dados",
+      "text": "As despesas registradas e os dados de perfil são armazenados exclusivamente para uso do próprio usuário. Imagens de recibos enviadas para análise são transmitidas ao modelo Gemini (Google) apenas para processamento e extração das informações. Nenhuma imagem é armazenada pela API após a resposta ser retornada."
+    },
+    "disclaimer": {
+      "title": "Isenção de Responsabilidade",
+      "text": "A API é fornecida \"no estado em que se encontra\", sem garantias de qualquer tipo. O autor não se responsabiliza por danos decorrentes do uso ou incapacidade de uso do serviço."
+    },
+    "license": {
+      "title": "Licença do Código-Fonte",
+      "text": "O código-fonte da Cycle Finance API é distribuído sob a",
+      "mitLicense": "licença MIT",
+      "complement": ". Isso se aplica ao código em si, não ao serviço hospedado nem aos dados dos usuários."
+    },
+    "docs": {
+      "title": "Documentação",
+      "text": "A documentação pública da API está disponível em",
+      "repoText": ". O repositório está disponível no"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Despesas",
+  "table": {
+    "id": "ID",
+    "title": "Título",
+    "category": "Categoria",
+    "price": "Preço",
+    "supplier": "Fornecedor",
+    "createdAt": "Criado há",
+    "empty": "Nenhuma despesa cadastrada."
+  },
+  "filters": {
+    "label": "Filtros:",
+    "expenseId": "ID da despesa",
+    "expenseName": "Nome do Produto",
+    "allCategories": "Todas Categorias",
+    "filter": "Filtrar resultados",
+    "clear": "Remover filtros"
+  },
+  "details": {
+    "description": "Detalhes da despesa",
+    "category": "Categoria",
+    "product": "Serviço/Produto",
+    "cardDigits": "Cartão (dígitos finais)",
+    "supplier": "Fornecedor (empresa)",
+    "doneAgo": "Realizado há",
+    "createdAt": "Data de criação",
+    "tableProduct": "Produto",
+    "tablePrice": "Preço",
+    "tableLocation": "Estado/Município",
+    "tableDescription": "Descrição",
+    "total": "Total da despesa:"
+  },
+  "delete": {
+    "title": "Você tem certeza que deseja excluir a despesa?",
+    "description": "A despesa em questão será deletada permanentemente sem possibilidade de restauração.",
+    "cancel": "Cancelar",
+    "confirm": "Excluir"
+  },
+  "update": {
+    "title": "Editar despesa",
+    "titleField": "Título",
+    "enterprise": "Empresa",
+    "description": "Descrição",
+    "cnpj": "CNPJ",
+    "source": "Fonte",
+    "price": "Valor",
+    "cardDigits": "Últimos dígitos do cartão",
+    "cancel": "Cancelar",
+    "save": "Salvar"
+  },
+  "toast": {
+    "deleteSuccess": "A despesa foi apagada com sucesso!",
+    "deleteError": "Erro ao apagar a despesa.",
+    "updateSuccess": "Despesa atualizada com sucesso!",
+    "updateError": "Erro ao atualizar despesa."
+  }
+}

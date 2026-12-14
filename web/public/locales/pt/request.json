@@ -1,0 +1,13 @@
+{
+  "title": "Recupere sua conta!",
+  "subtitle": "Informe seu e-mail abaixo para receber um link de atulização de senha.",
+  "emailLabel": "E-mail",
+  "submit": "Enviar",
+  "resetLinkTitle": "Use o link abaixo!",
+  "resetLinkText": "Clique aqui para redefinir sua senha",
+  "hasAccount": "Já tem uma conta?",
+  "login": "Faça login",
+  "toast": {
+    "success": "Link de renovação enviado com sucesso!"
+  }
+}

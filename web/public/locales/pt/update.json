@@ -1,0 +1,16 @@
+{
+  "title": "Confirme sua nova senha abaixo!",
+  "subtitle": "Informe corretamente sua nova senha seguindo os critérios de validações exigidas na etapa.",
+  "passwordLabel": "Senha",
+  "confirmPasswordLabel": "Digite a senha novamente",
+  "submit": "Confirmar",
+  "hasAccount": "Já tem uma conta?",
+  "login": "Faça login",
+  "showPassword": "Mostrar senha",
+  "hidePassword": "Ocultar senha",
+  "toast": {
+    "success": "A senha foi redefinida com sucesso.",
+    "error": "Error ao redefinir senha.",
+    "invalidToken": "Token inválido."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "dialog": {
+    "title": "Gerenciamento de Categorias",
+    "description": "Informações acerca das categorias",
+    "listTitle": "Lista de Categorias",
+    "listDescription": "Detalhes da categoria"
+  },
+  "form": {
+    "nameLabel": "Nome",
+    "namePlaceholder": "Digite o nome da categoria",
+    "nameHint": "Preencha com o nome da categoria que deseja utilizar no cadastro das despesas.",
+    "descriptionLabel": "Descrição",
+    "descriptionPlaceholder": "Digite uma descrição para a sua categoria. Ex.: serve para...",
+    "descriptionHint": "Cadastre a descrição de sua categoria.",
+    "submit": "Cadastrar",
+    "cancel": "Cancelar"
+  },
+  "table": {
+    "title": "Título",
+    "description": "Descrição",
+    "createdAt": "Criado há",
+    "noDescription": "Sem descrição.",
+    "total": "Total da Categorias:"
+  },
+  "delete": {
+    "title": "Você tem certeza que deseja excluir a categoria?",
+    "description": "A categoria em questão será deletada permanentemente sem possibilidade de restauração.",
+    "cancel": "Cancelar",
+    "confirm": "Excluir"
+  },
+  "toast": {
+    "deleteSuccess": "A categoria foi apagada com sucesso!",
+    "deleteError": "Error ao apagar a categoria.",
+    "registerSuccess": "Categoria cadastrada com sucesso.",
+    "registerError": "Erro ao cadastrar categoria."
+  }
+}

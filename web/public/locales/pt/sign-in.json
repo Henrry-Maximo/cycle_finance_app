@@ -1,0 +1,17 @@
+{
+  "title": "Entrar na conta",
+  "subtitle": "Bem-vindo de volta! Insira seus dados para acessar.",
+  "emailLabel": "E-mail",
+  "passwordLabel": "Senha",
+  "forgotPassword": "Esqueceu a senha?",
+  "submit": "Acessar plataforma",
+  "noAccount": "Não tem uma conta?",
+  "register": "Cadastre-se",
+  "learnMore": "Saiba mais",
+  "showPassword": "Mostrar senha",
+  "hidePassword": "Ocultar senha",
+  "toast": {
+    "success": "Usuário autenticado com sucesso.",
+    "error": "Credenciais inválidas."
+  }
+}

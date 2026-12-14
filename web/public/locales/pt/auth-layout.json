@@ -1,0 +1,13 @@
+{
+  "appName": "Cycle Finance Web.",
+  "subtitle": "Sua plataforma de acompanhamento de gastos.",
+  "alpha": {
+    "badge": "Plataforma em Desenvolvimento (Fase Alpha)",
+    "description": "Aplicação em fase alpha. Algumas funcionalidades ainda estão em processo de desenvolvimento, porém o essencial para cadastro e análise de despesas já está disponível.",
+    "progressLabel": "Progresso do projeto (v1)"
+  },
+  "footer": {
+    "copyright": "© {{year}} Cycle Finance.",
+    "allRights": "Todos os direitos reservados."
+  }
+}
