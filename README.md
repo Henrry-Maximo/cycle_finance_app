@@ -145,8 +145,8 @@
 - [x] Adicionar dialog dos "termos de uso e política de privacidade"
 - [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Adicionar verificador de autenticação para redicionar para home;
-- [ ] Verificar atualizações de informações de acordo com ações;
-- [ ] Icon modo dark com bug em mobile;
+- [x] Verificar atualizações de informações de acordo com ações;
+- [x] Icon modo dark com bug em mobile;
 - [ ] Sobreposição dos elementos nativos do browser no hud;
 - [ ] Inverter data do gráfico para padrão DD/MM/YEAR.
 - [ ] Personalizar alerta do checkbox (browser);
