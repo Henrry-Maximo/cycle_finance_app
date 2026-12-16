@@ -3,6 +3,7 @@ import { FastifyReply, FastifyRequest } from "fastify";
 import { InvalidCredentialsError } from "@/use-cases/errors/invalid-credentials-error";
 import { makeAuthenticateRegisterUseCase } from "@/use-cases/factories/make-authenticate-use-case";
 import { authenticateSessionsBodySchema } from "./schemas/authenticate-sessions.schema";
+import { env } from "@/env";
 
 export async function authenticate(req: FastifyRequest, reply: FastifyReply) {
   const { email, password } = authenticateSessionsBodySchema.parse(req.body);
@@ -13,7 +14,7 @@ export async function authenticate(req: FastifyRequest, reply: FastifyReply) {
     const { user } = await authenticateUseCase.execute({
       email,
       password,
-    });
+    });=
 
     const token = await reply.jwtSign(
       {
@@ -39,8 +40,8 @@ export async function authenticate(req: FastifyRequest, reply: FastifyReply) {
     return reply
       .setCookie("refreshToken", refreshToken, {
         path: "/", // todas as rotas podem ler este cookie
-        secure: true, // cookie encripitado via HTTPs
-        sameSite: "none", // permite cross-site (Vercel + Render)
+        secure: env.NODE_ENV === "production" ? true : false, // cookie encripitado via HTTPs
+        sameSite: env.NODE_ENV === "production" ? "none" : "lax", // permite cross-site (Vercel + Render)
         httpOnly: true, // acessado somente pelo backend da aplicação (contexto da requisição/resposta)
       })
       .status(200)
