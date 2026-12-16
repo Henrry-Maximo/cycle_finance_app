@@ -1,0 +1,12 @@
+{
+  "skipToContent": "Skip to content",
+  "nav": {
+    "login": "Sign in",
+    "register": "Create account"
+  },
+  "footer": {
+    "copyright": "© 2026 Cycle Finance. All rights reserved.",
+    "apiDocs": "API Documentation",
+    "terms": "Terms of service and privacy policy"
+  }
+}

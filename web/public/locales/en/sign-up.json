@@ -1,0 +1,22 @@
+{
+  "title": "Create your account",
+  "subtitle": "Welcome! Enter your details to create your account and start using it today.",
+  "usernameLabel": "Username",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "forgotPassword": "Forgot your password?",
+  "submit": "Create account",
+  "terms": "By continuing, you agree to our",
+  "termsLink": "terms of service and privacy policy",
+  "hasAccount": "Already have an account?",
+  "login": "Sign in",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "toast": {
+    "success": "User registered successfully!",
+    "conflict": "Could not complete registration. If you already have an account, sign in or use \"Forgot your password?\".",
+    "rateLimit": "Too many attempts. Please wait a moment and try again.",
+    "invalid": "Please check the information provided.",
+    "error": "Error registering user."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Sign in",
+  "subtitle": "Welcome back! Enter your credentials to access.",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "forgotPassword": "Forgot your password?",
+  "submit": "Access platform",
+  "noAccount": "Don't have an account?",
+  "register": "Sign up",
+  "learnMore": "Learn more",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "toast": {
+    "success": "User authenticated successfully.",
+    "error": "Invalid credentials."
+  }
+}

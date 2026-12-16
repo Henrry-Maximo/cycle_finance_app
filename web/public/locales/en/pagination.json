@@ -1,0 +1,8 @@
+{
+  "total": "Total of {{count}} item(s)",
+  "page": "Page {{current}} of {{total}}",
+  "first": "First page",
+  "previous": "Previous page",
+  "next": "Next page",
+  "last": "Last page"
+}

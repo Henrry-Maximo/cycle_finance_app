@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "expenses": "Expenses",
+    "scan": "Scan",
+    "categories": "Categories"
+  },
+  "footer": {
+    "copyright": "Cycle Finance.",
+    "allRights": "All rights reserved.",
+    "terms": "Terms of Use and Privacy Policy"
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading..."
+  },
+  "session": {
+    "logout": "Session ended.",
+    "logoutError": "Error ending user session."
+  }
+}

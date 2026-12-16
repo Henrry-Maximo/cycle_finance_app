@@ -1,0 +1,58 @@
+{
+  "title": "Expenses",
+  "table": {
+    "id": "ID",
+    "title": "Title",
+    "category": "Category",
+    "price": "Price",
+    "supplier": "Supplier",
+    "createdAt": "Created",
+    "empty": "No expenses registered."
+  },
+  "filters": {
+    "label": "Filters:",
+    "expenseId": "Expense ID",
+    "expenseName": "Product Name",
+    "allCategories": "All Categories",
+    "filter": "Filter results",
+    "clear": "Clear filters"
+  },
+  "details": {
+    "description": "Expense details",
+    "category": "Category",
+    "product": "Service/Product",
+    "cardDigits": "Card (last digits)",
+    "supplier": "Supplier (company)",
+    "doneAgo": "Done",
+    "createdAt": "Created at",
+    "tableProduct": "Product",
+    "tablePrice": "Price",
+    "tableLocation": "State/City",
+    "tableDescription": "Description",
+    "total": "Expense total:"
+  },
+  "delete": {
+    "title": "Are you sure you want to delete this expense?",
+    "description": "This expense will be permanently deleted with no possibility of restoration.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "update": {
+    "title": "Edit expense",
+    "titleField": "Title",
+    "enterprise": "Company",
+    "description": "Description",
+    "cnpj": "Tax ID",
+    "source": "Source",
+    "price": "Amount",
+    "cardDigits": "Last card digits",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "toast": {
+    "deleteSuccess": "Expense deleted successfully!",
+    "deleteError": "Error deleting expense.",
+    "updateSuccess": "Expense updated successfully!",
+    "updateError": "Error updating expense."
+  }
+}

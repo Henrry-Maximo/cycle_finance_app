@@ -1,0 +1,44 @@
+{
+  "title": "Scan",
+  "hint": "Some fields cannot be edited; a new analysis must be generated.",
+  "upload": {
+    "title": "Upload your receipt!",
+    "description": "Attach your purchase receipt for analysis.",
+    "analyze": "Analyze",
+    "discard": "Discard",
+    "manual": "Manual Entry",
+    "or": "OR"
+  },
+  "form": {
+    "title": "Title",
+    "titlePlaceholder": "Enter the product name(s)",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter a description for the expense",
+    "date": "Date",
+    "enterprise": "Company",
+    "enterprisePlaceholder": "Enter the company name",
+    "enterpriseHint": "Company obtained from the receipt",
+    "cnpj": "Tax ID",
+    "cnpjPlaceholder": "Enter the company tax ID",
+    "cnpjHint": "Tax ID obtained from the receipt",
+    "source": "State/City",
+    "sourcePlaceholder": "Enter the state and city",
+    "sourceHint": "Location obtained from the receipt",
+    "price": "Price",
+    "priceHint": "Price obtained from the receipt",
+    "card": "Card",
+    "cardPlaceholder": "Enter the last 3 digits",
+    "cardHint": "Card digits obtained from the receipt",
+    "category": "Category",
+    "categoryLoading": "Loading categories...",
+    "categoryPlaceholder": "Select a category",
+    "categoryHint": "Choose a category",
+    "categoryWarning": "(must be registered in advance).",
+    "submit": "Register Expense",
+    "reanalyze": "Analyze Again",
+    "submitHint": "Check the information above and only proceed with registration if everything is correct. Otherwise, request a new analysis."
+  },
+  "toast": {
+    "registerError": "Error registering expense."
+  }
+}

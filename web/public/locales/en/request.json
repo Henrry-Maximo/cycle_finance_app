@@ -1,0 +1,13 @@
+{
+  "title": "Recover your account!",
+  "subtitle": "Enter your email below to receive a password reset link.",
+  "emailLabel": "Email",
+  "submit": "Send",
+  "resetLinkTitle": "Use the link below!",
+  "resetLinkText": "Click here to reset your password",
+  "hasAccount": "Already have an account?",
+  "login": "Sign in",
+  "toast": {
+    "success": "Reset link sent successfully!"
+  }
+}

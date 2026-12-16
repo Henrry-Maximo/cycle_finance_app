@@ -1,0 +1,37 @@
+{
+  "dialog": {
+    "title": "Category Management",
+    "description": "Information about categories",
+    "listTitle": "Category List",
+    "listDescription": "Category details"
+  },
+  "form": {
+    "nameLabel": "Name",
+    "namePlaceholder": "Enter the category name",
+    "nameHint": "Fill in the name of the category you want to use when registering expenses.",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Enter a description for your category. E.g.: used for...",
+    "descriptionHint": "Register your category description.",
+    "submit": "Register",
+    "cancel": "Cancel"
+  },
+  "table": {
+    "title": "Title",
+    "description": "Description",
+    "createdAt": "Created",
+    "noDescription": "No description.",
+    "total": "Total Categories:"
+  },
+  "delete": {
+    "title": "Are you sure you want to delete this category?",
+    "description": "This category will be permanently deleted with no possibility of restoration.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "toast": {
+    "deleteSuccess": "Category deleted successfully!",
+    "deleteError": "Error deleting category.",
+    "registerSuccess": "Category registered successfully.",
+    "registerError": "Error registering category."
+  }
+}

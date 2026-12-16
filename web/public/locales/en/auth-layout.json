@@ -1,0 +1,13 @@
+{
+  "appName": "Cycle Finance Web.",
+  "subtitle": "Your expense tracking platform.",
+  "alpha": {
+    "badge": "Platform Under Development (Alpha Phase)",
+    "description": "Application in alpha phase. Some features are still under development, but the essentials for registering and analyzing expenses are already available.",
+    "progressLabel": "Project progress (v1)"
+  },
+  "footer": {
+    "copyright": "© {{year}} Cycle Finance.",
+    "allRights": "All rights reserved."
+  }
+}

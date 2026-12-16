@@ -1,0 +1,16 @@
+{
+  "title": "Confirm your new password below!",
+  "subtitle": "Enter your new password correctly following the required validation criteria.",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Enter password again",
+  "submit": "Confirm",
+  "hasAccount": "Already have an account?",
+  "login": "Sign in",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "toast": {
+    "success": "Password reset successfully.",
+    "error": "Error resetting password.",
+    "invalidToken": "Invalid token."
+  }
+}

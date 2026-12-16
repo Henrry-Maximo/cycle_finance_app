@@ -1,0 +1,36 @@
+{
+  "title": "Settings",
+  "profile": {
+    "title": "Profile",
+    "description": "Manage your basic account information.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "updateButton": "Update profile",
+    "deleteButton": "Delete my account"
+  },
+  "security": {
+    "title": "Security",
+    "description": "Update your access password.",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "updateButton": "Change password"
+  },
+  "ai": {
+    "title": "AI Integration",
+    "description": "Enter your API key to enable intelligent processing of receipts and expenses.",
+    "apiKeyLabel": "Gemini API Key",
+    "apiKeyHint": "Your key is used only for document reading via OCR.",
+    "saveButton": "Save API key"
+  },
+  "deleteAccount": {
+    "title": "Delete account",
+    "description": "Are you sure? The account and all registered data will be permanently and irreversibly deleted.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "toast": {
+    "deleteSuccess": "User deleted successfully!",
+    "deleteError": "Error deleting user. Please try again!",
+    "profileNotFound": "Profile not found."
+  }
+}

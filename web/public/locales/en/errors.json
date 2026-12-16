@@ -1,0 +1,26 @@
+{
+  "notFound": {
+    "title": "Page not found",
+    "chaos": "CHAOS MODE ACTIVATED",
+    "defaultMessage": "Looks like this page was cut from the budget.",
+    "backText": "Back to",
+    "backToLogin": "Login",
+    "easterEgg": [
+      "Clicking won't make the page appear...",
+      "Seriously, it won't.",
+      "This is not in the budget.",
+      "Each click costs $0.01.",
+      "Have you added up how much you've spent clicking here?",
+      "This has become a recurring expense.",
+      "Your financial advisor would be disappointed.",
+      "Chaos mode activating soon...",
+      "Last chance to stop.",
+      "Alright, you asked for it."
+    ]
+  },
+  "serverError": {
+    "title": "Processing error!",
+    "backText": "Back to",
+    "backToDashboard": "Dashboard"
+  }
+}

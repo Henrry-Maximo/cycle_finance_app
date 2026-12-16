@@ -1,0 +1,78 @@
+{
+  "dialog": {
+    "title": "Terms of Use",
+    "description": "Please read carefully before using the platform.",
+    "about": {
+      "title": "About the platform",
+      "text": "Cycle Finance is a financial management system that allows you to register expenses manually or by capturing receipts using your device's camera. The system provides visualizations and analyses of spending by day, month, and year."
+    },
+    "usage": {
+      "title": "Platform usage",
+      "text": "By using Cycle Finance, you agree to use the platform only for legitimate purposes. The following are prohibited:",
+      "items": [
+        "Using the platform for illegal or unauthorized purposes",
+        "Attempting to access other users' data",
+        "Interfering with the proper functioning of the service"
+      ]
+    },
+    "account": {
+      "title": "Account and access",
+      "text": "Each user is identified by a JWT automatically renewed via refresh token. When you delete your account, all linked expenses and categories will be permanently removed. The password reset token expires in 15 minutes and can only be used once."
+    },
+    "privacy": {
+      "title": "Privacy and data",
+      "text": "Cycle Finance collects and stores the following data provided by the user:",
+      "items": [
+        "Registration data: name and email",
+        "Financial data: registered expenses and their categories"
+      ],
+      "complement": "This data is stored exclusively for the user's own use and is not shared with third parties, except as described below."
+    },
+    "ai": {
+      "title": "Receipt processing by AI",
+      "text": "When using the receipt scanning feature, the uploaded image is transmitted to the Gemini model, developed by Google, exclusively for automatic extraction of receipt information. No image is stored by the platform after processing. The use of Gemini is subject to the",
+      "googlePolicy": "Google Privacy Policy"
+    },
+    "license": {
+      "title": "Source code license",
+      "text": "The source code is distributed under the MIT license. This applies to the code itself, not to the hosted service or user data."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "text": "The platform is provided \"as is\", without warranties of any kind. The author is not responsible for damages arising from the use or inability to use the service."
+    }
+  },
+  "api": {
+    "title": "Terms of Use — Cycle Finance API",
+    "version": "Version 1.0.0 · Under development",
+    "intro": "By using the Cycle Finance API, you agree to the terms described below. This API is maintained by",
+    "usage": {
+      "title": "Permitted Use",
+      "text": "The API must be used only for legitimate purposes. The following are prohibited:",
+      "items": [
+        "Using the API for illegal or unauthorized purposes",
+        "Interfering with the proper functioning of the service",
+        "Attempting to access other users' data"
+      ]
+    },
+    "privacy": {
+      "title": "Privacy and Data",
+      "text": "Registered expenses and profile data are stored exclusively for the user's own use. Receipt images submitted for analysis are transmitted to the Gemini model (Google) only for processing and information extraction. No image is stored by the API after the response is returned."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "text": "The API is provided \"as is\", without warranties of any kind. The author is not responsible for damages arising from the use or inability to use the service."
+    },
+    "license": {
+      "title": "Source Code License",
+      "text": "The Cycle Finance API source code is distributed under the",
+      "mitLicense": "MIT license",
+      "complement": ". This applies to the code itself, not to the hosted service or user data."
+    },
+    "docs": {
+      "title": "Documentation",
+      "text": "The public API documentation is available at",
+      "repoText": ". The repository is available on"
+    }
+  }
+}

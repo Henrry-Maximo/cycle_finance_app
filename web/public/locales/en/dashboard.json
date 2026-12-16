@@ -1,0 +1,28 @@
+{
+  "greeting": {
+    "dawn": "Good night",
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "subtitle": "Dashboard: your financial summary.",
+  "cards": {
+    "dayTransactions": "Total transactions (day)",
+    "daySpent": "Total spent (day)",
+    "monthTransactions": "Total transactions (month)",
+    "monthSpent": "Total spent (month)",
+    "compareYesterday": "compared to yesterday",
+    "compareLastMonth": "compared to last month"
+  },
+  "spentChart": {
+    "title": "Spending over period",
+    "description": "Daily spending over period",
+    "period": "Period:",
+    "empty": "No expenses registered!"
+  },
+  "popularChart": {
+    "title": "Popular categories",
+    "emptyExpenses": "No expenses registered!",
+    "emptyCategories": "No categories registered!"
+  }
+}

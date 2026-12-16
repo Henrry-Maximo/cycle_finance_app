@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "description": "Register expenses by typing or sending a photo of your receipt. Cycle Finance organizes everything and shows your spending by day, month, and period.",
+    "cta": "Create account",
+    "login": "Sign in",
+    "alphaBadge": "Alpha phase",
+    "alphaDescription": "Some features are still under development."
+  },
+  "features": {
+    "title": "Register, review, and understand your spending",
+    "manual": {
+      "title": "Manual entry",
+      "description": "Register title, category, amount, supplier, and date in just a few fields."
+    },
+    "scan": {
+      "title": "Receipt scanning",
+      "description": "Upload a JPEG or PNG photo up to 5 MB. The system extracts the information and suggests values and dates."
+    },
+    "panel": {
+      "title": "Spending panel",
+      "description": "See the daily and monthly totals, daily spending over the period, and the most used categories."
+    },
+    "history": {
+      "title": "Filtered history",
+      "description": "Filter expenses by period and category. The list is paginated with 15 items per page."
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "step": "Step",
+    "steps": [
+      {
+        "title": "Create your account",
+        "description": "Sign up with email and password. If you forget your password, reset it via email."
+      },
+      {
+        "title": "Register your expenses",
+        "description": "Type the expense or upload the receipt and review the suggested data."
+      },
+      {
+        "title": "Track on the panel",
+        "description": "View totals, charts, and categories whenever you want."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Your data stays protected",
+    "termsText": "Read our",
+    "termsLink": "Terms of service and privacy policy",
+    "items": [
+      "Passwords are stored as hashes. Not even the administrator can see them.",
+      "Sessions use JWT with refresh token and are terminated when the account is deleted.",
+      "Deleting your account also removes all linked expenses and categories.",
+      "Your Gemini API key is used only for receipt scanning."
+    ]
+  },
+  "cta": {
+    "title": "Start tracking your expenses.",
+    "register": "Create account",
+    "login": "I already have an account"
+  }
+}
