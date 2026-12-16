@@ -14,7 +14,7 @@ export async function authenticate(req: FastifyRequest, reply: FastifyReply) {
     const { user } = await authenticateUseCase.execute({
       email,
       password,
-    });=
+    });
 
     const token = await reply.jwtSign(
       {
