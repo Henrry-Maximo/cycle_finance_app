@@ -59,6 +59,7 @@
 - [x] O usuário deve poder visualizar a quantidade de despesas por categoria;
 - [x] O usuário deve poder filtrar seu histórico de despesas por período e por categoria;
 - [x] O usuário deve poder enviar o comprovante e o sistema deve extrair as informações;
+- [ ] O usuário deve poder escolher o idioma da aplicação (ou nativo browser);
 - [x] O sistema deve sugerir valores e datas com base no comprovante;
 - [x] O administrador deve poder visualizar todos os usuários.
 
@@ -83,6 +84,7 @@
 - [x] Descrição de objetivos de cada rota swagger;
 - [x] Especificar se dado é query/parameter na rota swagger;
 - [ ] É permitido cadastrar até 3 usuários por IP em uma 1 hora; 
+- [ ] Implementar idempotências nos métodos de criação/atualização (POST/PUT/PATCH);
 
 ### Regras de Negócio (RN)
 
@@ -142,14 +144,15 @@
 - [x] Ajustar responsividade dos componentes;
 - [x] Corrigir filtros na pesquisa de despesas;
 - [x] Adicionar versão da plataforma na interface e API;
-- [x] Adicionar dialog dos "termos de uso e política de privacidade"
-- [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
-- [ ] Adicionar verificador de autenticação para redicionar para home;
+- [x] Adicionar dialog dos "termos de uso e política de privacidade";
 - [x] Verificar atualizações de informações de acordo com ações;
 - [x] Icon modo dark com bug em mobile;
+- [ ] Adicionar verificador de autenticação para redicionar para home;
+- [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Sobreposição dos elementos nativos do browser no hud;
-- [ ] Inverter data do gráfico para padrão DD/MM/YEAR.
+- [ ] Inverter data do gráfico para padrão DD/MM/YEAR;
 - [ ] Personalizar alerta do checkbox (browser);
+- [ ] Interface com disponibilidade em pt/en/jp;
 
 ### Cobertura dos Testes Unitários
 
