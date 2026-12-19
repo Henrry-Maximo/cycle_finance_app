@@ -69,6 +69,7 @@ export function Dashboard() {
                     .split('-')
                     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
                     .join(' ')}
+                  !
                 </span>
               </h1>
               <div className="mt-2 flex justify-between md:mt-0">

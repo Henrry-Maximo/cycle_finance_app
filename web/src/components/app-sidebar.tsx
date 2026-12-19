@@ -116,7 +116,7 @@ export function AppSidebar() {
                       sidebar.setOpen(false);
                     }}
                   >
-                    <ScanIcon className="mr-2 h-4 w-4" />
+                    <ScanIcon className="mr-2 h-12 w-12" />
                     <span>Escanear</span>
                   </Button>
                 </SidebarMenuButton>
@@ -127,8 +127,11 @@ export function AppSidebar() {
                     setTimeout(() => setOpenCategories(true), 300);
                   }}
                 >
-                  <Button variant="ghost" className="w-full cursor-pointer justify-start">
-                    <TagIcon className="mr-2 h-4 w-4" />
+                  <Button
+                    variant="ghost"
+                    className="w-full cursor-pointer justify-start"
+                  >
+                    <TagIcon className="mr-2 h-12 w-12" />
                     <span>Categorias</span>
                   </Button>
                 </SidebarMenuButton>
@@ -141,7 +144,7 @@ export function AppSidebar() {
                   variant="ghost"
                   className="w-full cursor-pointer justify-start"
                 >
-                  <File className="mr-2 h-4 w-4" />
+                  <File className="mr-2 h-4 w-12" />
                   <span>Meus uploads</span>
                 </Button>
               </DialogTrigger>
@@ -155,6 +158,21 @@ export function AppSidebar() {
         </SidebarContent>
 
         <SidebarFooter>
+          <div className="flex h-full w-full flex-col justify-center gap-4 rounded-sm border-2 px-4 py-2">
+            <div className="text-accent-foreground flex flex-col gap-2">
+              <h1 className="ml-2 text-sm">Assinatura?</h1>
+              <p className="text-secondary-foreground text-xs">
+                Faça sua assinatura agora mesmo para aproveitar todas as
+                funcionalidades da plataforma.
+              </p>
+            </div>
+            <Button size="sm" variant="outline">
+              Assinar
+            </Button>
+          </div>
+
+          <Separator />
+
           <SidebarMenu className="flex gap-2">
             <SidebarMenuItem className="flex items-center justify-center">
               <SidebarMenuButton>
