@@ -1,0 +1,8 @@
+{
+  "total": "合計 {{count}} 件",
+  "page": "{{current}} / {{total}} ページ",
+  "first": "最初のページ",
+  "previous": "前のページ",
+  "next": "次のページ",
+  "last": "最後のページ"
+}

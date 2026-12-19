@@ -1,0 +1,37 @@
+{
+  "dialog": {
+    "title": "カテゴリ管理",
+    "description": "カテゴリに関する情報",
+    "listTitle": "カテゴリ一覧",
+    "listDescription": "カテゴリの詳細"
+  },
+  "form": {
+    "nameLabel": "名前",
+    "namePlaceholder": "カテゴリ名を入力してください",
+    "nameHint": "支出登録で使用するカテゴリ名を入力してください。",
+    "descriptionLabel": "説明",
+    "descriptionPlaceholder": "カテゴリの説明を入力してください。例：用途は...",
+    "descriptionHint": "カテゴリの説明を登録してください。",
+    "submit": "登録",
+    "cancel": "キャンセル"
+  },
+  "table": {
+    "title": "タイトル",
+    "description": "説明",
+    "createdAt": "登録日",
+    "noDescription": "説明なし。",
+    "total": "カテゴリ合計："
+  },
+  "delete": {
+    "title": "このカテゴリを削除してもよろしいですか？",
+    "description": "このカテゴリは完全に削除され、復元することはできません。",
+    "cancel": "キャンセル",
+    "confirm": "削除"
+  },
+  "toast": {
+    "deleteSuccess": "カテゴリが正常に削除されました！",
+    "deleteError": "カテゴリの削除中にエラーが発生しました。",
+    "registerSuccess": "カテゴリが正常に登録されました。",
+    "registerError": "カテゴリの登録中にエラーが発生しました。"
+  }
+}

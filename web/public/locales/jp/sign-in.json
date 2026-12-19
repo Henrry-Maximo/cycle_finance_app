@@ -1,0 +1,17 @@
+{
+  "title": "アカウントにログイン",
+  "subtitle": "おかえりなさい！アクセスするためにデータを入力してください。",
+  "emailLabel": "メールアドレス",
+  "passwordLabel": "パスワード",
+  "forgotPassword": "パスワードをお忘れですか？",
+  "submit": "プラットフォームにアクセス",
+  "noAccount": "アカウントをお持ちでないですか？",
+  "register": "登録する",
+  "learnMore": "詳細を見る",
+  "showPassword": "パスワードを表示",
+  "hidePassword": "パスワードを非表示",
+  "toast": {
+    "success": "ユーザーが正常に認証されました。",
+    "error": "認証情報が無効です。"
+  }
+}

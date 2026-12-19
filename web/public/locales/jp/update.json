@@ -1,0 +1,16 @@
+{
+  "title": "新しいパスワードを確認してください！",
+  "subtitle": "ステップで要求される検証基準に従って、新しいパスワードを正しく入力してください。",
+  "passwordLabel": "パスワード",
+  "confirmPasswordLabel": "パスワードを再入力",
+  "submit": "確認",
+  "hasAccount": "すでにアカウントをお持ちですか？",
+  "login": "ログインする",
+  "showPassword": "パスワードを表示",
+  "hidePassword": "パスワードを非表示",
+  "toast": {
+    "success": "パスワードが正常にリセットされました。",
+    "error": "パスワードのリセット中にエラーが発生しました。",
+    "invalidToken": "無効なトークンです。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "スキャン",
+  "hint": "一部のフィールドは編集できません。新しい分析を生成する必要があります。",
+  "upload": {
+    "title": "アップロードしてください！",
+    "description": "購入証明書を添付して分析してください。",
+    "analyze": "分析する",
+    "discard": "破棄する",
+    "manual": "手動登録",
+    "or": "または"
+  },
+  "form": {
+    "title": "タイトル",
+    "titlePlaceholder": "商品名を入力してください",
+    "description": "説明",
+    "descriptionPlaceholder": "支出の説明を入力してください",
+    "date": "日付",
+    "enterprise": "企業",
+    "enterprisePlaceholder": "企業名を入力してください",
+    "enterpriseHint": "証明書から取得した企業名",
+    "cnpj": "CNPJ",
+    "cnpjPlaceholder": "企業のCNPJを入力してください",
+    "cnpjHint": "証明書から取得したCNPJ",
+    "source": "都道府県／市区町村",
+    "sourcePlaceholder": "都道府県と市区町村を入力してください",
+    "sourceHint": "証明書から取得した所在地",
+    "price": "金額",
+    "priceHint": "証明書から取得した金額",
+    "card": "カード",
+    "cardPlaceholder": "末尾3桁を入力してください",
+    "cardHint": "証明書から取得したカードの数字",
+    "category": "カテゴリ",
+    "categoryLoading": "カテゴリを読み込み中...",
+    "categoryPlaceholder": "カテゴリを選択してください",
+    "categoryHint": "カテゴリを選択してください",
+    "categoryWarning": "（事前に登録が必要です）。",
+    "submit": "支出を登録",
+    "reanalyze": "再分析する",
+    "submitHint": "上記の情報を確認し、すべて正しい場合のみ登録してください。そうでない場合は、新しい分析をリクエストしてください。"
+  },
+  "toast": {
+    "registerError": "支出の登録中にエラーが発生しました。"
+  }
+}

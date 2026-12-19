@@ -1,0 +1,12 @@
+{
+  "skipToContent": "コンテンツにスキップ",
+  "nav": {
+    "login": "ログイン",
+    "register": "アカウントを作成"
+  },
+  "footer": {
+    "copyright": "© 2026 Cycle Finance. 全著作権所有。",
+    "apiDocs": "APIドキュメント",
+    "terms": "利用規約とプライバシーポリシー"
+  }
+}

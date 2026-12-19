@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "expenses": "支出",
+    "scan": "スキャン",
+    "categories": "カテゴリ"
+  },
+  "footer": {
+    "copyright": "Cycle Finance.",
+    "allRights": "全著作権所有。",
+    "terms": "利用規約とプライバシーポリシー"
+  },
+  "actions": {
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "loading": "読み込み中..."
+  },
+  "session": {
+    "logout": "セッションが終了しました。",
+    "logoutError": "セッションの終了中にエラーが発生しました。"
+  }
+}

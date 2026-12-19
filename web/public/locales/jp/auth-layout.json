@@ -1,0 +1,13 @@
+{
+  "appName": "Cycle Finance Web.",
+  "subtitle": "支出管理プラットフォーム。",
+  "alpha": {
+    "badge": "開発中（アルファ版）",
+    "description": "アルファ版のアプリケーションです。一部の機能はまだ開発中ですが、支出の登録と分析に必要な基本機能はすでに利用可能です。",
+    "progressLabel": "プロジェクトの進捗（v1）"
+  },
+  "footer": {
+    "copyright": "© {{year}} Cycle Finance.",
+    "allRights": "全著作権所有。"
+  }
+}

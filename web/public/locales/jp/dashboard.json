@@ -1,0 +1,28 @@
+{
+  "greeting": {
+    "dawn": "おはようございます（深夜）",
+    "morning": "おはようございます",
+    "afternoon": "こんにちは",
+    "evening": "こんばんは"
+  },
+  "subtitle": "ダッシュボード：財務の概要。",
+  "cards": {
+    "dayTransactions": "本日の取引合計",
+    "daySpent": "本日の支出合計",
+    "monthTransactions": "今月の取引合計",
+    "monthSpent": "今月の支出合計",
+    "compareYesterday": "昨日と比較",
+    "compareLastMonth": "先月と比較"
+  },
+  "spentChart": {
+    "title": "期間内の支出",
+    "description": "期間内の日次支出",
+    "period": "期間：",
+    "empty": "支出が登録されていません！"
+  },
+  "popularChart": {
+    "title": "人気カテゴリ",
+    "emptyExpenses": "支出が登録されていません！",
+    "emptyCategories": "カテゴリが登録されていません！"
+  }
+}

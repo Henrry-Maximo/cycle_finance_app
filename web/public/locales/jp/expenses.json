@@ -1,0 +1,58 @@
+{
+  "title": "支出",
+  "table": {
+    "id": "ID",
+    "title": "タイトル",
+    "category": "カテゴリ",
+    "price": "金額",
+    "supplier": "取引先",
+    "createdAt": "登録日",
+    "empty": "支出が登録されていません。"
+  },
+  "filters": {
+    "label": "フィルター：",
+    "expenseId": "支出ID",
+    "expenseName": "商品名",
+    "allCategories": "すべてのカテゴリ",
+    "filter": "結果を絞り込む",
+    "clear": "フィルターを削除"
+  },
+  "details": {
+    "description": "支出の詳細",
+    "category": "カテゴリ",
+    "product": "サービス／商品",
+    "cardDigits": "カード（末尾の数字）",
+    "supplier": "取引先（企業）",
+    "doneAgo": "実行日時",
+    "createdAt": "作成日",
+    "tableProduct": "商品",
+    "tablePrice": "金額",
+    "tableLocation": "都道府県／市区町村",
+    "tableDescription": "説明",
+    "total": "支出合計："
+  },
+  "delete": {
+    "title": "この支出を削除してもよろしいですか？",
+    "description": "この支出は完全に削除され、復元することはできません。",
+    "cancel": "キャンセル",
+    "confirm": "削除"
+  },
+  "update": {
+    "title": "支出を編集",
+    "titleField": "タイトル",
+    "enterprise": "企業",
+    "description": "説明",
+    "cnpj": "CNPJ",
+    "source": "出典",
+    "price": "金額",
+    "cardDigits": "カードの末尾の数字",
+    "cancel": "キャンセル",
+    "save": "保存"
+  },
+  "toast": {
+    "deleteSuccess": "支出が正常に削除されました！",
+    "deleteError": "支出の削除中にエラーが発生しました。",
+    "updateSuccess": "支出が正常に更新されました！",
+    "updateError": "支出の更新中にエラーが発生しました。"
+  }
+}
