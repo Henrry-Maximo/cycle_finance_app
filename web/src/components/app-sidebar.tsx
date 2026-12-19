@@ -86,6 +86,7 @@ export function AppSidebar() {
                     onClick={() => {
                       navigate('/');
                       sidebar.setOpen(false);
+                      sidebar.setOpenMobile(false);
                     }}
                   >
                     <LaptopIcon className="mr-2 h-4 w-4" />
@@ -100,6 +101,7 @@ export function AppSidebar() {
                     onClick={() => {
                       navigate('/expenses');
                       sidebar.setOpen(false);
+                      sidebar.setOpenMobile(false);
                     }}
                   >
                     <TableIcon className="mr-2 h-4 w-4" />
@@ -114,6 +116,7 @@ export function AppSidebar() {
                     onClick={() => {
                       navigate('/scan');
                       sidebar.setOpen(false);
+                      sidebar.setOpenMobile(false);
                     }}
                   >
                     <ScanIcon className="mr-2 h-12 w-12" />
