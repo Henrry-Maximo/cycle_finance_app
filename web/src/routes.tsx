@@ -15,7 +15,7 @@ import { SignUp } from './pages/auth/sign-up';
 import { ProtectedRoute } from './ProtectedRoute';
 import { TermsLicenseApi } from './pages/app/terms-license-api';
 import { ServiceLayout } from './pages/_layouts/service';
-import { Home } from './pages/home';
+import { Home } from './pages/preview/home';
 import { SidebarProvider } from './components/ui/sidebar';
 
 export const router = createBrowserRouter([
