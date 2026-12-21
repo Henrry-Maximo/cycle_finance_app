@@ -14,6 +14,7 @@ export class InMemoryUsersRepository implements UsersRepository {
       name: data.name,
       email: data.email,
       role: data.role ?? "MEMBER",
+      plan: data.plan ?? "BASIC",
       password_hash: data.password_hash,
       terms_accepted_at: new Date(),
       terms_version: "1.0.0",
