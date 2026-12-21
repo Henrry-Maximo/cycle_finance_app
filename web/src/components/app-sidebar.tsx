@@ -172,29 +172,40 @@ export function AppSidebar() {
             <Button size="sm" variant="outline">
               Assinar
             </Button>
+            <p className="px-2 text-[10px] text-gray-300">Oferta Especial</p>
           </div>
 
           <Separator />
 
           <SidebarMenu className="flex gap-2">
             <SidebarMenuItem className="flex items-center justify-center">
-              <SidebarMenuButton>
-                <UserCircleIcon />
-                {isLoadingProfile ? (
-                  <Skeleton className="h-4 w-32" />
-                ) : (
-                  <>
-                    <span className="transition-colors duration-300 md:block md:text-xs md:font-medium">
-                      {profile?.name
-                        .split('-')
-                        .map(
-                          (word) =>
-                            word.charAt(0).toUpperCase() + word.slice(1),
-                        )
-                        .join(' ')}
-                    </span>
-                  </>
-                )}
+              <SidebarMenuButton asChild>
+                <Button
+                  variant="ghost"
+                  className="w-full cursor-pointer justify-start"
+                  onClick={() => {
+                    navigate('/settings');
+                    sidebar.setOpen(false);
+                    sidebar.setOpenMobile(false);
+                  }}
+                >
+                  <UserCircleIcon />
+                  {isLoadingProfile ? (
+                    <Skeleton className="h-4 w-32" />
+                  ) : (
+                    <>
+                      <span className="transition-colors duration-300 md:block md:text-xs md:font-medium">
+                        {profile?.name
+                          .split('-')
+                          .map(
+                            (word) =>
+                              word.charAt(0).toUpperCase() + word.slice(1),
+                          )
+                          .join(' ')}
+                      </span>
+                    </>
+                  )}
+                </Button>
               </SidebarMenuButton>
             </SidebarMenuItem>
 
