@@ -147,6 +147,7 @@
 - [x] Adicionar dialog dos "termos de uso e política de privacidade";
 - [x] Verificar atualizações de informações de acordo com ações;
 - [x] Icon modo dark com bug em mobile;
+- [x] Adicionar aviso sobre planos da plataforma no sidebar; 
 - [ ] Adicionar filtro através dos cards (automático);
 - [ ] Botão de perfil da sidebar direcionar para configurações;
 - [ ] Corrigir altura do dialog de categoria;
