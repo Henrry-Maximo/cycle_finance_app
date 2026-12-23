@@ -169,7 +169,7 @@ export function AppSidebar() {
                 funcionalidades da plataforma.
               </p>
             </div>
-            <Button size="sm" variant="outline">
+            <Button size="sm" variant="outline" disabled>
               Assinar
             </Button>
             <p className="px-2 text-[10px] text-gray-300">Oferta Especial</p>

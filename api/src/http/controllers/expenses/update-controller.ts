@@ -7,9 +7,13 @@ import {
   patchExpenseBodySchema,
   updateExpensesParamsSchema,
 } from "./schemas/patch-expense.schema";
+import z from "zod";
+
+type UpdateExpenseParamsSchema = z.infer<typeof updateExpensesParamsSchema>;
+type PatchExpenseBodySchema = z.infer<typeof patchExpenseBodySchema>;
 
 export async function update(req: FastifyRequest, reply: FastifyReply) {
-  const { id } = updateExpensesParamsSchema.parse(req.params);
+  const { id } = req.params as UpdateExpenseParamsSchema;
 
   const {
     title,
@@ -20,7 +24,7 @@ export async function update(req: FastifyRequest, reply: FastifyReply) {
     source,
     card_last_digits,
     category_id,
-  } = patchExpenseBodySchema.parse(req.body);
+  } = req.body as PatchExpenseBodySchema;
 
   try {
     const updateExpensesUseCase = MakeUpdateExpensesUseCase();

@@ -5,7 +5,6 @@ import { InMemoryCategoriesRepository } from "@/repositories/in-memory/in-memory
 import { InMemoryExpensesRepository } from "@/repositories/in-memory/in-memory-expenses-repository";
 import { InMemoryUsersRepository } from "@/repositories/in-memory/in-memory-users-repository";
 
-import { ResourceNotFoundError } from "./errors/resource-not-found-error";
 import { RegisterExpensesUseCase } from "./register-expenses";
 import { UserNotIdentifiedError } from "./errors/user-not-identifier-error";
 import { CategoryNotFoundError } from "./errors/category-not-found-error";
