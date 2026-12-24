@@ -50,7 +50,7 @@ export function AppSidebar() {
 
   return (
     <Dialog open={openCategories} onOpenChange={setOpenCategories}>
-      <Sidebar className="border-gay-400 border-r-2">
+      <Sidebar className="border-gay-400 w-80 border-r-2">
         <SidebarHeader className="flex flex-row pt-4 pb-2 pl-4">
           <img
             src={currentLogo}

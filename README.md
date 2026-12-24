@@ -108,6 +108,7 @@
 - [x] Ao deletar uma conta, todas as despesas e categorias vinculadas devem ser deletadas em cascata;
 - [x] O usuário deve ter acesso aos termos de serviços/política de privacidade;
 - [x] O usuário deve ter acesso a documentação da API;
+- [ ] Os dados sensíveis devem ser salvados criptografado, impedindo que o administrador do database por visualizar;
 
 ### Funcionalidades (FT)
 
