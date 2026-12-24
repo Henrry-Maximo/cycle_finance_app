@@ -149,10 +149,10 @@
 - [x] Verificar atualizações de informações de acordo com ações;
 - [x] Icon modo dark com bug em mobile;
 - [x] Adicionar aviso sobre planos da plataforma no sidebar; 
+- [x] Botão de perfil da sidebar direcionar para configurações;
+- [x] Ajuste de preenchimento dos botões da sidebar;
 - [ ] Adicionar filtro através dos cards (automático);
-- [ ] Botão de perfil da sidebar direcionar para configurações;
 - [ ] Corrigir altura do dialog de categoria;
-- [ ] Ajuste de preenchimento dos botões da sidebar;
 - [ ] Adicionar verificador de autenticação para redicionar para home;
 - [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Sobreposição dos elementos nativos do browser no hud;
