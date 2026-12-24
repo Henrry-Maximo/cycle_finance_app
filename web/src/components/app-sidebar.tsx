@@ -50,7 +50,7 @@ export function AppSidebar() {
 
   return (
     <Dialog open={openCategories} onOpenChange={setOpenCategories}>
-      <Sidebar className="border-gay-400 w-80 border-r-2">
+      <Sidebar className="border-gay-400 rounded-sm border-r-2">
         <SidebarHeader className="flex flex-row pt-4 pb-2 pl-4">
           <img
             src={currentLogo}
@@ -79,10 +79,10 @@ export function AppSidebar() {
           <SidebarGroup>
             <SidebarMenu>
               <SidebarMenuItem>
-                <SidebarMenuButton>
+                <SidebarMenuButton asChild>
                   <Button
                     variant="ghost"
-                    className="w-full cursor-pointer justify-start"
+                    className="h-12 w-full cursor-pointer justify-start"
                     onClick={() => {
                       navigate('/');
                       sidebar.setOpen(false);
@@ -94,10 +94,10 @@ export function AppSidebar() {
                   </Button>
                 </SidebarMenuButton>
 
-                <SidebarMenuButton>
+                <SidebarMenuButton asChild>
                   <Button
                     variant="ghost"
-                    className="w-full cursor-pointer justify-start"
+                    className="h-12 w-full cursor-pointer justify-start"
                     onClick={() => {
                       navigate('/expenses');
                       sidebar.setOpen(false);
@@ -109,10 +109,10 @@ export function AppSidebar() {
                   </Button>
                 </SidebarMenuButton>
 
-                <SidebarMenuButton>
+                <SidebarMenuButton asChild>
                   <Button
                     variant="ghost"
-                    className="w-full cursor-pointer justify-start"
+                    className="h-12 w-full cursor-pointer justify-start"
                     onClick={() => {
                       navigate('/scan');
                       sidebar.setOpen(false);
@@ -129,10 +129,11 @@ export function AppSidebar() {
                     sidebar.setOpen(false);
                     setTimeout(() => setOpenCategories(true), 300);
                   }}
+                  asChild
                 >
                   <Button
                     variant="ghost"
-                    className="w-full cursor-pointer justify-start"
+                    className="h-12 w-full cursor-pointer justify-start"
                   >
                     <TagIcon className="mr-2 h-12 w-12" />
                     <span>Categorias</span>
