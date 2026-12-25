@@ -30,6 +30,7 @@ jobs:
       - name: Run tests
         working-directory: api
         env:
+          RECAPTCHA_SECRET_KEY: ${{ secrets.RECAPTCHA_SECRET_KEY || 'test-recaptcha-secret' }}
           NODE_ENV: test
           JWT_SECRET: ci-secret
           DATABASE_URL: postgresql://fake:fake@localhost:5432/fake
