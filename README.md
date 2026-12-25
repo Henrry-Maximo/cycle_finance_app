@@ -83,8 +83,6 @@
 - [x] Rotas HTTPs com status code adequável swagger;
 - [x] Descrição de objetivos de cada rota swagger;
 - [x] Especificar se dado é query/parameter na rota swagger;
-- [ ] É permitido cadastrar até 3 usuários por IP em uma 1 hora; 
-- [ ] Implementar idempotências nos métodos de criação/atualização (POST/PUT/PATCH);
 
 ### Regras de Negócio (RN)
 
@@ -108,9 +106,8 @@
 - [x] Ao deletar uma conta, todas as despesas e categorias vinculadas devem ser deletadas em cascata;
 - [x] O usuário deve ter acesso aos termos de serviços/política de privacidade;
 - [x] O usuário deve ter acesso a documentação da API;
-- [ ] Os dados sensíveis devem ser salvados criptografado, impedindo que o administrador do database por visualizar;
 
-### Funcionalidades (FT)
+### Funcionalidades (frontend)
 
 - [x] Autenticação: dados sensível em memória - CONTEXT API;
 - [x] Redefinição de senha;
@@ -151,14 +148,14 @@
 - [x] Adicionar aviso sobre planos da plataforma no sidebar; 
 - [x] Botão de perfil da sidebar direcionar para configurações;
 - [x] Ajuste de preenchimento dos botões da sidebar;
-- [ ] Adicionar filtro através dos cards (automático);
-- [ ] Corrigir altura do dialog de categoria;
-- [ ] Adicionar verificador de autenticação para redicionar para home;
-- [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
-- [ ] Sobreposição dos elementos nativos do browser no hud;
-- [ ] Inverter data do gráfico para padrão DD/MM/YEAR;
 - [ ] Personalizar alerta do checkbox (browser);
+- [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
+- [ ] Corrigir altura do dialog de categoria;
+- [ ] Inverter data do gráfico para padrão DD/MM/YEAR;
+- [ ] Sobreposição dos elementos nativos do browser no hud;
 - [ ] Interface com disponibilidade em pt/en/jp;
+- [ ] Adicionar verificador de autenticação para redicionar para home;
+- [ ] Adicionar filtro através dos cards (automático);
 
 ### Cobertura dos Testes Unitários
 
@@ -176,11 +173,13 @@
 - [ ] As imagens dos comprovantes devem ser armazenadas em um serviço de Object Storage (S3/R2);
 - [ ] Realizar integração com ferramenta externa de log: DataDog, NewRelic, Sentry;
 - [ ] Implementar rate limit por IP/Header/API-Key (token bucket);
+- [ ] É permitido cadastrar até 3 usuários por IP em uma 1 hora; 
+- [ ] Implementar idempotências nos métodos de criação/atualização (POST/PUT/PATCH);
 
 ### Regras de Negócio (RN)
 
 - [ ] Se a planilha contiver um gasto com uma categoria que ultrapasse o limite de 15 categorias, ou se a linha estiver corrompida, o sistema deve rejeitar o lote inteiro e retornar um relatório de erros;
-
+- [ ] Os dados sensíveis devem ser salvados criptografado, impedindo que o administrador do database por visualizar;
 
 ## Fluxograma de Desenvolvimento
 
@@ -194,6 +193,7 @@
 - [X] PasswordResetTokens
 - [x] Expenses
 - [x] Categories
+- [ ] UsersLogs
 
 ### Relacionamentos
 
