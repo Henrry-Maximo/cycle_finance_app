@@ -11,16 +11,21 @@ import { Dialog, DialogTrigger } from '@/components/ui/dialog';
 import { Link } from 'react-router-dom';
 import { TypeAnimation } from 'react-type-animation';
 import { TermsLicense } from '../app/terms-license';
+import {
+  GithubLogoIcon,
+  LinkedinLogoIcon,
+  MailboxIcon,
+} from '@phosphor-icons/react';
 
 export function Home() {
   const SEQUENCIA = [
-    'Saiba para onde vai cada real.',
+    'Saiba para onde vai cada real utilizando IA para cadastro.',
     2000,
-    'Envie o comprovante e deixe o sistema ler os dados.',
+    'Envie o comprovante e deixe a IA ler os dados.',
     2000,
     'Economize tempo no cadastro das despesas com IA.',
     2000,
-    'Entenda os seus gastos, pense no futuro.',
+    'Entenda os seus gastos com a ajuda da IA, pense no futuro.',
     2000,
   ];
 
@@ -87,7 +92,7 @@ export function Home() {
             />
           </h1>
           <p className="text-muted-foreground mt-5 max-w-md text-base leading-relaxed">
-            Registre despesas digitando ou enviando a foto do comprovante. O
+            Registre despesas utilizando IA, enviando a foto do comprovante. O
             Cycle Finance organiza tudo e mostra seus gastos por dia, mês e
             período.
           </p>
@@ -158,15 +163,15 @@ export function Home() {
               Seus dados ficam protegidos
             </h2>
             <Dialog>
-              <p className="mt-4 text-xs leading-relaxed text-muted-foreground md:text-sm">
+              <p className="text-muted-foreground mt-4 text-xs leading-relaxed md:text-sm">
                 Leia nossos{' '}
                 <DialogTrigger
-                  className={`text-primary font-medium underline underline-offset-4 ${FOCO}`}
+                  className={`text-primary font-medium underline underline-offset-4 ${FOCO} cursor-pointer hover:text-blue-600`}
                 >
-                Termos de serviço e política de privacidade
+                  Termos de serviço e política de privacidade
                 </DialogTrigger>
               </p>
-              
+
               <TermsLicense />
             </Dialog>
           </div>
@@ -178,6 +183,65 @@ export function Home() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="border-t">
+        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-[1fr_1.4fr]">
+          <div className="space-y-3">
+            <Badge variant="outline">Projeto independente</Badge>
+            <h2 className="text-2xl font-bold tracking-tight md:text-3xl">
+              Feito por uma pessoa, não por uma corporação
+            </h2>
+          </div>
+
+          <div className="space-y-4">
+            <p className="text-muted-foreground text-sm leading-relaxed md:text-base">
+              Olá, tudo bem? Me chamo{' '}
+              <strong className="text-foreground font-medium">
+                Henrique Maximo
+              </strong>
+              , desenvolvedor responsável pelo Cycle Finance. Criei esta
+              plataforma para resolver um problema real: registrar gastos sem
+              precisar digitar tudo na mão — a IA analisa o comprovante e você
+              só precisa confirmar. Tudo isso, claro, sem abrir mão da
+              privacidade dos seus dados.
+            </p>
+            <p className="text-muted-foreground text-sm leading-relaxed md:text-base">
+              Como o sistema está em evolução constante, seu feedback faz toda a
+              diferença. Se encontrar algum bug, tiver ideias de melhorias ou
+              quiser trocar uma ideia sobre o projeto, pode falar diretamente
+              comigo:
+            </p>
+
+            <div className="flex flex-wrap items-center gap-5 pt-2 text-sm">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noreferrer"
+                className={`text-foreground hover:text-primary inline-flex items-center gap-2 font-medium transition-colors ${FOCO}`}
+              >
+                <GithubLogoIcon className="size-4" />
+                GitHub
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noreferrer"
+                className={`text-foreground hover:text-primary inline-flex items-center gap-2 font-medium transition-colors ${FOCO}`}
+              >
+                <LinkedinLogoIcon className="size-4" />
+                LinkedIn
+              </a>
+              <a
+                href="mailto:seu-email@gmail.com"
+                className={`text-foreground hover:text-primary inline-flex items-center gap-2 font-medium transition-colors ${FOCO}`}
+              >
+                <MailboxIcon className="size-4" />
+                E-mail
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
