@@ -107,7 +107,7 @@ export function Request() {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="h-11 w-full bg-zinc-900 text-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-800 hover:text-blue-500 active:scale-[0.98] dark:hover:border-blue-800 dark:hover:text-blue-600"
+              className="h-11 w-full bg-blue-700 text-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-800 hover:text-blue-500 active:scale-[0.98] dark:hover:border-blue-800 dark:hover:text-blue-600"
             >
               {isSubmitting && (
                 <CircleNotchIcon className="h-14 w-14 animate-spin" />

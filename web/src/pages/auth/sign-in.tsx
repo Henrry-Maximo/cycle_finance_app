@@ -110,7 +110,7 @@ export function SignIn() {
                 <Input
                   {...register('email')}
                   type="email"
-                  placeholder="email"
+                  placeholder="seu@email.com"
                   className="text-accent-foreground h-11 transition-all focus:ring-blue-600"
                 />
                 {errors.email && (
@@ -172,7 +172,7 @@ export function SignIn() {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="flex h-11 w-full cursor-pointer flex-row items-center justify-center gap-2 bg-zinc-900 text-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-800 hover:text-blue-500 active:scale-[0.98] dark:hover:border-blue-800 dark:hover:text-blue-600"
+              className="flex h-11 w-full cursor-pointer flex-row items-center justify-center gap-2 bg-blue-700 text-white shadow-sm transition-all hover:cursor-pointer hover:border-2 hover:border-blue-600 hover:bg-zinc-800 hover:text-blue-500 active:scale-[0.98] dark:hover:border-blue-800 dark:hover:text-blue-600"
             >
               {isSubmitting && (
                 <CircleNotchIcon className="h-14 w-14 animate-spin" />
@@ -191,9 +191,6 @@ export function SignIn() {
                 Cadastre-se
               </Link>
             </p>
-            <Button asChild variant="link" className="px-0">
-              <Link to="/home">Saiba mais</Link>
-            </Button>
           </footer>
         </div>
       </main>

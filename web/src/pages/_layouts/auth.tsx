@@ -1,7 +1,7 @@
-import { WarningCircleIcon } from '@phosphor-icons/react';
-import { Outlet } from 'react-router-dom';
+import { Link, Outlet } from 'react-router-dom';
 
 import logoDark from '@/assets/logo_dark.png';
+import { Button } from '@/components/ui/button';
 
 export function AuthLayout() {
   return (
@@ -9,18 +9,18 @@ export function AuthLayout() {
       <div className="relative hidden flex-col items-center justify-center overflow-hidden bg-zinc-950 lg:flex">
         {/* <div className="absolute h-80 w-80 bg-blue-600/4- blur-[120px] rounded-full -top-10 -left-10" /> */}
 
-        <div className="relative z-10 flex h-full w-full flex-col gap-6 border-r-2 border-blue-600 px-4 py-2">
-          <header className="flex justify-between">
+        <div className="relative z-10 flex h-full w-full flex-col gap-6 border-r-2 border-blue-600/10 px-4 py-2">
+          {/* <header className="flex justify-between">
             <p className="text-sm text-zinc-600">Cycle Finance Web.</p>
             <a
-              href="https://github.com/Henrry-Maximo"
+              href="https://henrry-maximo.vercel.app/"
               target="_blank"
-              className="text-sm text-zinc-600"
+              className="text-sm text-zinc-600 transition hover:text-blue-400"
               rel="noreferrer"
             >
               Eu, Henrry-Maximo.
             </a>
-          </header>
+          </header> */}
           <main className="z-10 flex flex-1 flex-col items-center justify-center gap-6">
             <img
               src={logoDark}
@@ -32,11 +32,22 @@ export function AuthLayout() {
                 <span className="text-blue-400">C</span>ycle{' '}
                 <span className="text-blue-400">F</span>inance
               </h2>
-              <p className="text-md text-zinc-500">
-                Sua plataforma de acompanhamento de gastos.
+              <p className="mx-auto mt-2 max-w-sm text-base text-zinc-400">
+                Sua plataforma de gestão de despesas automatizada com{' '}
+                <span className="bg-linear-to-r from-blue-400 to-cyan-300 bg-clip-text font-semibold text-transparent">
+                  IA
+                </span>
+                .
               </p>
+              <Button
+                asChild
+                variant="link"
+                className="px-0 text-blue-400 hover:underline"
+              >
+                <Link to="/home">Saiba mais</Link>
+              </Button>
             </div>
-            <div className="flex w-md flex-col items-center justify-center gap-2">
+            {/* <div className="flex w-md flex-col items-center justify-center gap-2">
               <p className="flex items-center gap-2 font-semibold text-red-700">
                 <WarningCircleIcon className="h-6 w-6" /> Plataforma em
                 Desenvolvimento (Fase Alpha)
@@ -58,7 +69,7 @@ export function AuthLayout() {
                   />
                 </div>
               </div>
-            </div>
+            </div> */}
           </main>
           <footer className="flex justify-between">
             <p className="text-sm text-zinc-600">
