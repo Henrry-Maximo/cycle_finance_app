@@ -150,8 +150,9 @@
 - [x] Ajuste de preenchimento dos botões da sidebar;
 - [x] Refinar UI de autenticação, adicionar seção do criador na landing page e atualizar Termos de Uso;
 - [x] Personalizar alerta do checkbox (browser);
-- [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
+- [x] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Corrigir altura do dialog de categoria;
+- [ ] Ajustar resposta de aviso/erro das operações (tratamento de erros);
 - [ ] Inverter data do gráfico para padrão DD/MM/YEAR;
 - [ ] Sobreposição dos elementos nativos do browser no hud;
 - [ ] Interface com disponibilidade em pt/en/jp;
