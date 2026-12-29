@@ -37,6 +37,7 @@ import { Separator } from './ui/separator';
 import { DeleteCategoriesDialog } from './app-delete-category-dialog';
 import { DeleteCategoryContext } from '@/contexts/delete-category-context';
 import { zodResolver } from '@hookform/resolvers/zod';
+import { isAxiosError } from 'axios';
 
 const storeCategoriesSchema = z.object({
   title: z
@@ -91,10 +92,23 @@ export function StoreCategoriesDialog() {
 
       await queryClient.invalidateQueries({ queryKey: ['user-categories'] });
       toast.success('Categoria cadastrada com sucesso.');
-    } catch (err: any) {
-      // console.log(err.response);
-      const errorMessage = err?.message || 'Erro ao cadastrar categoria.';
-      toast.error(errorMessage);
+    } catch (err) {
+      if (isAxiosError(err)) {
+        const status = err.response?.status;
+
+        if (status === 403) {
+          toast.warning('O limite de cadastro de categorias foi alcançado.');
+          return;
+        }
+
+        if (status === 409) {
+          toast.warning('A categoria já existe.');
+          return;
+        }
+      }
+
+      toast.error('Não foi possível cadastrar a categoria.');
+      throw err;
     }
   }
 
