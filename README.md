@@ -148,7 +148,8 @@
 - [x] Adicionar aviso sobre planos da plataforma no sidebar; 
 - [x] Botão de perfil da sidebar direcionar para configurações;
 - [x] Ajuste de preenchimento dos botões da sidebar;
-- [ ] Personalizar alerta do checkbox (browser);
+- [x] Refinar UI de autenticação, adicionar seção do criador na landing page e atualizar Termos de Uso;
+- [x] Personalizar alerta do checkbox (browser);
 - [ ] Exibir mensagem de erro ao tentar recadastrar categoria;
 - [ ] Corrigir altura do dialog de categoria;
 - [ ] Inverter data do gráfico para padrão DD/MM/YEAR;

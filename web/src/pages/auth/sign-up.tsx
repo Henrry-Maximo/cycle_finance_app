@@ -44,6 +44,9 @@ export function SignUp() {
   const recaptchaRef = useRef<ReCAPTCHA>(null);
   const [captchaToken, setCaptchaToken] = useState<string | null>(null);
   const [showPassword, setShowPassword] = useState(false);
+  const [accepted, setAccepted] = useState(false);
+  const [error, setError] = useState(false);
+
   const navigate = useNavigate();
   const {
     register,
@@ -58,6 +61,12 @@ export function SignUp() {
   });
 
   async function handleSignIn(data: SignUpForm) {
+    if (!accepted) {
+      setError(true);
+      return;
+    }
+
+    setError(false);
     try {
       await registerUserFn({
         username: data.username,
@@ -125,6 +134,7 @@ export function SignUp() {
           <form
             className="flex flex-col gap-6"
             onSubmit={handleSubmit(handleSignIn)}
+            noValidate
           >
             <div className="space-y-4">
               <Field className="space-y-2">
@@ -221,27 +231,44 @@ export function SignUp() {
             </Button>
 
             <Dialog>
-              <Field orientation="horizontal" className="flex gap-4">
-                <Checkbox
-                  className="dark:border-accent cursor-pointer dark:border-2"
-                  id="terms-checkbox"
-                  name="terms-checkbox"
-                  required
-                  disabled={isSubmitting}
-                />
-                <Label
-                  htmlFor="terms-checkbox"
-                  className="text-accent-foreground cursor-pointer flex-wrap gap-0 text-xs leading-normal"
-                >
-                  Ao continuar, você concorda com nossos
-                  <DialogTrigger>
-                    <span className="cursor-pointer text-blue-600 hover:underline">
-                      termos de serviços e política de privacidade
-                    </span>
-                  </DialogTrigger>
-                  .
-                </Label>
-              </Field>
+              <div className="space-y-1.5">
+                <Field orientation="horizontal" className="flex gap-4">
+                  <Checkbox
+                    id="terms-checkbox"
+                    name="terms-checkbox"
+                    checked={accepted}
+                    onCheckedChange={(checked) => {
+                      setAccepted(checked === true);
+                      setError(false);
+                    }}
+                    className={`cursor-pointer dark:border-2 ${
+                      error
+                        ? 'border-red-500 dark:border-red-500'
+                        : 'dark:border-accent'
+                    }`}
+                    disabled={isSubmitting}
+                  />
+
+                  <Label
+                    htmlFor="terms-checkbox"
+                    className="text-accent-foreground cursor-pointer flex-wrap gap-0 text-xs leading-normal"
+                  >
+                    Ao continuar, você concorda com nossos{' '}
+                    <DialogTrigger asChild>
+                      <span className="cursor-pointer text-blue-600 hover:underline">
+                        termos de serviços e política de privacidade
+                      </span>
+                    </DialogTrigger>
+                    .
+                  </Label>
+                </Field>
+
+                {error && (
+                  <p className="text-xs font-medium text-red-400">
+                    Você precisa aceitar os termos para continuar.
+                  </p>
+                )}
+              </div>
 
               <TermsLicense />
             </Dialog>

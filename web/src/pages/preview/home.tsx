@@ -55,14 +55,14 @@ export function Home() {
 
   const RECURSOS = [
     {
+      titulo: 'Leitura de comprovante com IA',
+      texto:
+        'Envie uma foto em JPEG ou PNG de até 5 MB. O sistema extrai as informações e sugere valores e datas.',
+    },
+    {
       titulo: 'Registro manual',
       texto:
         'Cadastre título, categoria, valor, fornecedor e data da despesa em poucos campos.',
-    },
-    {
-      titulo: 'Leitura de comprovante',
-      texto:
-        'Envie uma foto em JPEG ou PNG de até 5 MB. O sistema extrai as informações e sugere valores e datas.',
     },
     {
       titulo: 'Painel do gasto',

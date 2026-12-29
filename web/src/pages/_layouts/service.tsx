@@ -70,7 +70,7 @@ export function ServiceLayout() {
             </a>
             <Dialog>
               <DialogTrigger
-                className={`hover:text-foreground transition-colors ${FOCO}`}
+                className={`hover:text-foreground transition-colors ${FOCO} cursor-pointer`}
               >
                 Termos de serviço e política de privacidade
               </DialogTrigger>
