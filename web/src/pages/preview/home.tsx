@@ -108,7 +108,7 @@ export function Home() {
               <Link to="/sign-in">Entrar na conta</Link>
             </Button>
           </div>
-          <div className="mt-6 flex items-start gap-3">
+          <div className="mt-6 flex items-center justify-start gap-3">
             <Badge variant="outline">Fase alpha</Badge>
             <p className="text-muted-foreground text-xs">
               Algumas funcionalidades ainda estão em desenvolvimento.
