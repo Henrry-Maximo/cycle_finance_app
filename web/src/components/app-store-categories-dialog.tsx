@@ -113,9 +113,9 @@ export function StoreCategoriesDialog() {
   }
 
   return (
-    <DialogContent className="max-h-[90vh] overflow-auto sm:max-w-2xl">
-      <DialogHeader>
-        <DialogTitle>Gerencimaneto de Categorias</DialogTitle>
+    <DialogContent className="max-h-[90dvh] w-[95vw] overflow-y-auto p-4 sm:max-w-2xl sm:p-6">
+      <DialogHeader className="text-left">
+        <DialogTitle>Gerenciamento de Categorias</DialogTitle>
         <DialogDescription>Informações acerca das categorias</DialogDescription>
       </DialogHeader>
 
@@ -124,25 +124,26 @@ export function StoreCategoriesDialog() {
           className="flex flex-col gap-4"
           onSubmit={handleSubmit(handleRegisterCategory)}
         >
-          <div className="space-y-4 py-4">
-            <div className="flex flex-col items-start gap-2 px-2 md:grid-cols-4">
-              <Label htmlFor="title" className="px-2 text-left">
+          <div className="space-y-4 py-2">
+            <div className="flex flex-col gap-2 md:grid md:grid-cols-4 md:items-start md:gap-4">
+              <Label htmlFor="title" className="text-left md:pt-2.5">
                 Nome
               </Label>
-              <div className="col-span-3">
+              <div className="w-full space-y-1.5 md:col-span-3">
                 <Input
                   id="title"
                   type="text"
                   placeholder="Digite o nome da categoria"
+                  className="w-full"
                   {...register('title')}
                   disabled={isSubmitting}
                 />
                 {errors.title ? (
-                  <span className="text-xs text-red-500">
+                  <span className="block text-xs text-red-500">
                     {errors.title.message}
                   </span>
                 ) : (
-                  <p className="text-muted-foreground text-xs">
+                  <p className="text-muted-foreground text-xs leading-relaxed">
                     Preencha com o nome da categoria que deseja utilizar no
                     cadastro das despesas.
                   </p>
@@ -150,14 +151,16 @@ export function StoreCategoriesDialog() {
               </div>
             </div>
 
-            <div className="flex flex-col items-start gap-2 px-2 md:grid-cols-4">
-              <Label htmlFor="description" className="px-2 text-left">
+            <div className="flex flex-col gap-2 md:grid md:grid-cols-4 md:items-start md:gap-4">
+              <Label htmlFor="description" className="text-left md:pt-2.5">
                 Descrição
               </Label>
-              <div className="col-span-3">
+              <div className="w-full space-y-1.5 md:col-span-3">
                 <Textarea
                   id="description"
                   placeholder="Digite uma descrição para a sua categoria. Ex.: serve para..."
+                  className="w-full resize-none"
+                  rows={3}
                   {...register('description')}
                   disabled={isSubmitting}
                 />
@@ -168,53 +171,53 @@ export function StoreCategoriesDialog() {
             </div>
           </div>
 
-          <DialogFooter className="flex flex-row justify-end">
-            <Button
-              variant="success"
-              size="default"
-              className="cursor-pointer"
-              disabled={isSubmitting}
-              type="submit"
-            >
-              <PencilIcon className="h-3 w-3" />
-              <span>Cadastrar</span>
-            </Button>
+          <DialogFooter className="flex flex-col-reverse gap-2 sm:flex-row sm:items-center sm:justify-end">
             <DialogClose asChild>
               <Button
-                variant="ghost"
+                variant="secondary"
                 size="default"
-                className="cursor-pointer"
+                className="h-8 w-full cursor-pointer border-2 border-red-800/50 hover:border-red-600 sm:w-auto"
                 disabled={isSubmitting}
                 type="button"
               >
-                <TrashIcon className="dark: h-3 w-3 text-rose-500 dark:text-rose-400" />
+                <TrashIcon className="h-3.5 w-3.5 text-rose-500 dark:text-rose-400" />
                 <span className="text-rose-500 dark:text-rose-400">
                   Cancelar
                 </span>
               </Button>
             </DialogClose>
+
+            <Button
+              variant="focus"
+              size="default"
+              className="h-8 w-full cursor-pointer sm:w-auto"
+              disabled={isSubmitting}
+              type="submit"
+            >
+              <PencilIcon className="h-3.5 w-3.5" />
+              <span>Cadastrar</span>
+            </Button>
           </DialogFooter>
         </form>
 
         <Separator />
 
-        <div className="space-y-6">
-          <DialogHeader>
+        <div className="space-y-4">
+          <DialogHeader className="text-left">
             <DialogTitle>Lista de Categorias</DialogTitle>
             <DialogDescription>Detalhes da categoria</DialogDescription>
           </DialogHeader>
 
-          <div className="max-h-62 overflow-y-auto">
+          <div className="max-h-60 overflow-x-auto overflow-y-auto rounded-md border">
             <Table>
               <TableHeader className="bg-popover sticky top-0 z-10">
                 <TableRow>
-                  {/* <TableHead className="w-24">ID</TableHead> */}
-                  <TableHead className="w-12">Título</TableHead>
-                  <TableHead className="hidden w-52 sm:table-cell">
+                  <TableHead>Título</TableHead>
+                  <TableHead className="hidden sm:table-cell">
                     Descrição
                   </TableHead>
-                  <TableHead className="w-16">Criado há</TableHead>
-                  <TableHead className="w-8"></TableHead>
+                  <TableHead className="whitespace-nowrap">Criado há</TableHead>
+                  <TableHead className="w-10 text-right"></TableHead>
                 </TableRow>
               </TableHeader>
 
@@ -222,51 +225,51 @@ export function StoreCategoriesDialog() {
                 {categoriesData?.categories.map((category) => {
                   return (
                     <TableRow key={category.id}>
-                      {/* <TableCell className="font-medium">
-                  019e3524-7c5a-75cd-b52e-239dad66fa0c
-                </TableCell> */}
-                      <TableCell className="font-medium">
+                      <TableCell className="max-w-[120px] truncate font-medium sm:max-w-none sm:whitespace-normal">
                         {category.title}
                       </TableCell>
-                      <TableCell className="hidden max-w-md wrap-break-word whitespace-normal sm:table-cell">
+                      <TableCell className="hidden max-w-xs break-words whitespace-normal sm:table-cell">
                         {category.description ? (
                           category.description
                         ) : (
-                          <span className="text-gray-400">Sem descrição.</span>
+                          <span className="text-muted-foreground">
+                            Sem descrição.
+                          </span>
                         )}
                       </TableCell>
-                      <TableCell className="text-muted-foreground flex flex-col">
-                        <span className="font-light">
-                          {format(category.created_at, 'dd/MM/yyyy')}
-                        </span>
-                        <span className="font-semibold">
-                          {formatDistanceToNow(category.created_at, {
-                            locale: ptBR,
-                            addSuffix: true,
-                          })}
-                        </span>
+                      <TableCell className="text-muted-foreground text-xs whitespace-nowrap">
+                        <div className="flex flex-col">
+                          <span className="font-light">
+                            {format(category.created_at, 'dd/MM/yyyy')}
+                          </span>
+                          <span className="font-semibold">
+                            {formatDistanceToNow(category.created_at, {
+                              locale: ptBR,
+                              addSuffix: true,
+                            })}
+                          </span>
+                        </div>
                       </TableCell>
-                      <DeleteCategoryContext.Provider
-                        value={{ handleDeleteCategory, isPending }}
-                      >
-                        <Dialog>
-                          <DialogTrigger asChild>
-                            <TableCell>
+                      <TableCell className="text-right">
+                        <DeleteCategoryContext.Provider
+                          value={{ handleDeleteCategory, isPending }}
+                        >
+                          <Dialog>
+                            <DialogTrigger asChild>
                               <Button
                                 variant="ghost"
-                                size="default"
-                                className="cursor-pointer"
-                                // onClick={() => handleDeleteCategory(category.id)}
+                                size="icon"
+                                className="h-8 w-8 cursor-pointer"
                               >
-                                <TrashIcon className="dark: h-3 w-3 text-rose-500 dark:text-rose-400" />
+                                <TrashIcon className="h-4 w-4 text-rose-500 dark:text-rose-400" />
                                 <span className="sr-only">Excluir</span>
                               </Button>
-                            </TableCell>
-                          </DialogTrigger>
+                            </DialogTrigger>
 
-                          <DeleteCategoriesDialog id={category.id} />
-                        </Dialog>
-                      </DeleteCategoryContext.Provider>
+                            <DeleteCategoriesDialog id={category.id} />
+                          </Dialog>
+                        </DeleteCategoryContext.Provider>
+                      </TableCell>
                     </TableRow>
                   );
                 })}
@@ -274,7 +277,12 @@ export function StoreCategoriesDialog() {
 
               <TableFooter className="bg-popover sticky bottom-0">
                 <TableRow>
-                  <TableCell colSpan={3}>Total da Categorias:</TableCell>
+                  <TableCell colSpan={2} className="sm:hidden">
+                    Total de Categorias:
+                  </TableCell>
+                  <TableCell colSpan={3} className="hidden sm:table-cell">
+                    Total de Categorias:
+                  </TableCell>
                   <TableCell className="text-right font-medium">
                     {categoriesData?.categories.length ?? 0}
                   </TableCell>
