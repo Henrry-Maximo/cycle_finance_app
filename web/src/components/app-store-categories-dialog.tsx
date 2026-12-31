@@ -51,6 +51,7 @@ type StoreCategoriesSchema = z.infer<typeof storeCategoriesSchema>;
 
 export function StoreCategoriesDialog() {
   const {
+    reset,
     register,
     handleSubmit,
     formState: { isSubmitting, errors },
@@ -78,7 +79,28 @@ export function StoreCategoriesDialog() {
       await queryClient.invalidateQueries({ queryKey: ['user-categories'] });
 
       toast.success('A categoria foi apagada com sucesso!');
-    } catch {
+    } catch (err) {
+      if (isAxiosError(err)) {
+        const status = err.response?.status;
+
+        if (status === 404) {
+          toast.warning('Não foi possível localizar a categoria.');
+          return;
+        }
+
+        if (status === 409) {
+          toast.warning(
+            'Não foi possível apagar a categoria devido ao vínculo com despesas.',
+          );
+          return;
+        }
+
+        if (status === 401) {
+          toast.warning('Você não tem permissão para apagar a categoria.');
+          return;
+        }
+      }
+
       toast.error('Error ao apagar a categoria.');
     }
   }
