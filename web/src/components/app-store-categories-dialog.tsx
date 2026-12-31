@@ -51,7 +51,6 @@ type StoreCategoriesSchema = z.infer<typeof storeCategoriesSchema>;
 
 export function StoreCategoriesDialog() {
   const {
-    reset,
     register,
     handleSubmit,
     formState: { isSubmitting, errors },

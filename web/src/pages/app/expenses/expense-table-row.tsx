@@ -19,6 +19,7 @@ import { DeleteExpenseContext } from '@/contexts/delete-expense-context';
 import { UpdateExpenseDialog } from '@/components/app-update-expense-dialog';
 import { UpdateExpenseContext } from '@/contexts/update-expense-context';
 import { useState } from 'react';
+import { AxiosError, isAxiosError } from 'axios';
 
 export interface ExpenseTableRowProps {
   expense: {
@@ -54,7 +55,21 @@ export function ExpenseTableRow({ expense }: ExpenseTableRowProps) {
         queryKey: ['metrics', 'user-expenses'],
       });
       toast.success('A despesa foi apagada com sucesso!');
-    } catch {
+    } catch (err) {
+      if (isAxiosError(err)) {
+        const status = err.response?.status;
+
+        if (status === 404) {
+          toast.warning('Não foi possível localizar a despesa.');
+          return;
+        }
+
+        if (status === 401) {
+          toast.warning('Você não tem permissão para apagar a despesa.');
+          return;
+        }
+      }
+
       toast.error('Erro ao apagar a despesa.');
     }
   }
