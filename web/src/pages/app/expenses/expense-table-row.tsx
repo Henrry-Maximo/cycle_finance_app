@@ -19,7 +19,7 @@ import { DeleteExpenseContext } from '@/contexts/delete-expense-context';
 import { UpdateExpenseDialog } from '@/components/app-update-expense-dialog';
 import { UpdateExpenseContext } from '@/contexts/update-expense-context';
 import { useState } from 'react';
-import { AxiosError, isAxiosError } from 'axios';
+import { isAxiosError } from 'axios';
 
 export interface ExpenseTableRowProps {
   expense: {
