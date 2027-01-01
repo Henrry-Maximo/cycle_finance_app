@@ -9,17 +9,9 @@ export async function updatePassword({
   password,
   token,
 }: UpdatePassword): Promise<void> {
-  try {
-    const { status } = await api.post(`/reset-password/${token}`, {
-      password,
-    });
+  await api.post(`/reset-password/${token}`, {
+    password,
+  });
 
-    if (status == 401) {
-      throw new Error('Token inválido.');
-    }
-
-    return;
-  } catch {
-    throw new Error('');
-  }
+  return;
 }

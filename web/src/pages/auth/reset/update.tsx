@@ -12,6 +12,7 @@ import { Button } from '@/components/ui/button';
 import { Field, FieldLabel } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
 import { zodResolver } from '@hookform/resolvers/zod';
+import { isAxiosError } from 'axios';
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 const resetPasswordForm = z
@@ -55,6 +56,7 @@ export function Update() {
   async function handleResetPassword(data: ResetPasswordForm) {
     try {
       const token = searchParams.get('token');
+
       if (!token) {
         toast.error('Token inválido.');
         navigate('/request');
@@ -68,7 +70,17 @@ export function Update() {
 
       toast.success('A senha foi redefinida com sucesso.');
       navigate('/sign-in');
-    } catch {
+    } catch (err) {
+      if (isAxiosError(err)) {
+        const status = err.response?.status;
+
+        if (status === 401) {
+          toast.warning('Token expirado ou inválido.');
+          navigate('/request');
+          return;
+        }
+      }
+
       toast.error('Error ao redefinir senha.');
     }
   }
