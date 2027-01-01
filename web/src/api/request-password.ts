@@ -1,9 +1,5 @@
 import { api } from '@/lib/axios';
 
-import { RequestPasswordError } from './errors/request-password-error';
-import { RequestPasswordFetchError } from './errors/request-password-fetch-error';
-import axios from 'axios';
-
 interface RequestPassword {
   email: string;
 }

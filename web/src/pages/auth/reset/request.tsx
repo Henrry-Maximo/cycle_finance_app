@@ -15,8 +15,6 @@ import { requestPassword } from '@/api/request-password';
 import { useMutation } from '@tanstack/react-query';
 import { toast } from 'sonner';
 
-import { RequestPasswordError } from '@/api/errors/request-password-error';
-import { RequestPasswordFetchError } from '@/api/errors/request-password-fetch-error';
 import { Input } from '@/components/ui/input';
 import { isAxiosError } from 'axios';
 
