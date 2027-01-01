@@ -74,9 +74,20 @@ export function Update() {
       if (isAxiosError(err)) {
         const status = err.response?.status;
 
+        if (status === 404) {
+          toast.warning('Usuário não encontrado.');
+          navigate('/request');
+          return;
+        }
+
         if (status === 401) {
           toast.warning('Token expirado ou inválido.');
           navigate('/request');
+          return;
+        }
+
+        if (status === 422) {
+          toast.warning('Reutilização de senha não é permitida.');
           return;
         }
       }
