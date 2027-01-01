@@ -18,6 +18,7 @@ import { toast } from 'sonner';
 import { RequestPasswordError } from '@/api/errors/request-password-error';
 import { RequestPasswordFetchError } from '@/api/errors/request-password-fetch-error';
 import { Input } from '@/components/ui/input';
+import { isAxiosError } from 'axios';
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 const requestPasswordForm = z.object({
@@ -57,13 +58,16 @@ export function Request() {
       setResetUrl(url);
       toast.success('Link de renovação enviado com sucesso!');
     } catch (err) {
-      if (err instanceof RequestPasswordError) {
-        toast.error(err.message);
+      if (isAxiosError(err)) {
+        const status = err.response?.status;
+
+        if (status === 404) {
+          // toast.warning('Usuário não encontrado.');
+          return;
+        }
       }
 
-      if (err instanceof RequestPasswordFetchError) {
-        toast.error(err.message);
-      }
+      toast.error('Erro na solicitação de renovação de senha.');
     }
   }
 
