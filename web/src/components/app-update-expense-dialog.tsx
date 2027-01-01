@@ -1,22 +1,23 @@
+import { updateExpense } from '@/api/update-expense';
 import { Button } from '@/components/ui/button';
 import {
   DialogClose,
   DialogContent,
+  DialogFooter,
   DialogHeader,
   DialogTitle,
-  DialogFooter,
 } from '@/components/ui/dialog';
-import { Input } from '@/components/ui/input';
 import { Field, FieldLabel } from '@/components/ui/field';
-import { Separator } from './ui/separator';
-import { useMutation } from '@tanstack/react-query';
-import { updateExpense } from '@/api/update-expense';
-import z from 'zod';
+import { Input } from '@/components/ui/input';
 import { useUpdateExpense } from '@/contexts/update-expense-context';
-import { toast } from 'sonner';
-import { useForm } from 'react-hook-form';
-import { SpinnerBallIcon } from '@phosphor-icons/react';
 import { queryClient } from '@/lib/react-query';
+import { SpinnerBallIcon } from '@phosphor-icons/react';
+import { useMutation } from '@tanstack/react-query';
+import { isAxiosError } from 'axios';
+import { useForm } from 'react-hook-form';
+import { toast } from 'sonner';
+import z from 'zod';
+import { Separator } from './ui/separator';
 
 const updateExpenseSchema = z.object({
   title: z.string(),
@@ -60,7 +61,23 @@ export function UpdateExpenseDialog() {
 
       queryClient.invalidateQueries({ queryKey: ['user-expenses'] });
       toast.success('Despesa atualizada com sucesso!');
-    } catch {
+    } catch (err) {
+      if (isAxiosError(err)) {
+        const status = err.response?.status;
+
+        if (status === 404) {
+          toast.warning('Não foi possível localizar a categoria.');
+          return;
+        }
+
+        if (status === 409) {
+          toast.warning(
+            'Não foi possível apagar a categoria devido ao vínculo com despesas.',
+          );
+          return;
+        }
+      }
+
       toast.error('Erro ao atualizar despesa.');
     }
   }
